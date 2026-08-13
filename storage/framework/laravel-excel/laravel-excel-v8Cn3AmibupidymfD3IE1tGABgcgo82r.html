@@ -1,0 +1,2014 @@
+<!DOCTYPE html>
+<html lang="">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <title>SISGA | Reporte de Catálogo de Pajuela</title>
+
+        <!-- Fonts -->
+        <!-- <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+        -->
+        <!--<link rel="stylesheet" href="http://localhost/css/admin_custom.css"> -->
+        <!-- Styles -->
+        <!-- CSS only -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-0evHe/X+R7YkIZDRvuzKMRqM+OrBnVFBL6DOitfPri4tjfHxaWutUpFmBp4vmVor" crossorigin="anonymous">
+        <style>
+            /*
+            * Estilos del membrete del reporte.
+            */
+            /**********************************/
+            
+            *
+            {
+               font-family: Arial, Helvetica, sans-serif;
+               font-size: 13px;
+            }
+            .title-membrete
+            {
+               font-size: 20px;
+               font-weight: 500;
+               text-align: left;
+               margin-right: 470px; 
+            }
+            .logo
+            {
+                width: 120px;
+                height: 90px;
+            }
+            .logo1{
+                width: 70px;
+            }
+            .title-system
+            {
+               font-size: 13px;
+               font-style: 500;    
+            }
+             
+            .title-report-name
+            {
+                font-size: 13px;
+                font-weight: 500px;
+                font-family: Arial, Helvetica, sans-serif;
+                margin-right: 390px;
+                line-height: 25px;
+            }
+
+            .table > :not(caption) > * > * {
+                padding: .1rem .1rem;
+                border: 1px solid #9b9b9b;
+            }
+
+            /**********************************/
+            /*
+            * Estilos De la tabla
+            */
+
+            th
+            {
+                text-align: center;
+                vertical-align: middle;
+               
+                border: 1px solid #9b9b9b;
+               
+                color: #333;
+                
+                padding-left: 26px;
+                padding-right: 26px;
+                margin-top: 160px;
+                font-size: 12px;
+            } 
+
+
+            td
+            {
+                text-align: center;
+                border: 1px solid #9b9b9b; 
+            }   
+            .resumen-data 
+            {
+               
+                /*background-color: #b7b6b6;*/
+                border:1px solid #9b9b9b;
+                border-radius: 3px; 
+                width: 100%;
+            }
+            .content-resumen-data 
+            {
+              font-size: 12px;
+              line-height: 3;
+              margin-left: 10px;   
+              font-weight: 600;   
+            }
+
+            .page-break {
+                page-break-after: always;
+            }            
+        </style> 
+    </head>
+    <body>
+    <!--CABECERA DEL REPORTE --> 
+    <div>
+        <table class="table">
+            <thead> 
+                 
+                <tr></tr>
+                <tr></tr>
+                <tr></tr>
+                <tr></tr> 
+                <tr>
+                    <th style="text-align: left; font-size: 15px; padding-left: 15px; vertical-align: middle; border: none; ">
+                      Agropecuaria La Luna
+                    </th>
+
+                    <th style="text-align: center; font-size: 20px; border: none;">
+                       
+                    </th>     
+                </tr> 
+                <tr>
+                   <th colspan="13" style="text-align:left; font-size: 15px; padding-left: 15px; border: none;"> 
+                        Reporte: Catálogo de Pajuela
+                    </th>
+                    <th style="text-align:center; font-weight: 600; border: none;"> 
+                        SISGA
+                    </th>  
+                </tr>
+                                
+                <tr>
+                    <th style="text-align:left; border: none; background-color: #fff;">
+                        Reporte Filtrado por: 
+                    </th>
+                    <th style="text-align:left; border: none; background-color: #fff;">
+                         
+                         
+
+                                                                                                                    </th>
+                    <th style="text-align:center; padding-left: 5px; border: none; background-color: #fff;" > 
+                       Fecha de Reporte: 10-06-2025, 01:06:03
+                    </th>
+                </tr>
+                <tr>
+                    <th style="text-align:left; border: none; background-color: #fff;">
+                        Ordenado por: 
+                    </th>
+                    <th colspan="2" style="text-align:left; border: none; background-color: #fff;">
+                        
+                                                   Código de Pajuela
+                                                                         
+                         
+                         
+                         
+                         
+                         
+                      
+                      de Forma
+                                                            Ascendente
+                             
+
+                             
+                    </th>
+                </tr>
+                <tr>
+                        <th style="text-align:left; border: none; background-color: #fff;">
+                            Stock Tipo: 
+                        </th>
+                        <th colspan="2" style="text-align:left; border: none; background-color: #fff;">
+                             
+                                                            Disponible 
+                             
+                             
+                        </th>
+                </tr>
+            </thead>
+        </table>
+    </div>
+    <!--FIN DE CABECERA DEL REPORTE -->   
+    <div>
+        <div class="main-table">
+           <table class="table table-bordered">
+                <thead class="title-table">
+                    <tr>
+                      
+                      <th colspan="8" style="text-align:center; background-color:#9b9b9b;"></th>
+                      <th colspan="3" style="text-align:center; background-color:#9b9b9b;">DISPONIBILIDAD STOCK</th>
+                      <th colspan="2" style="text-align:center; background-color:#9b9b9b;"></th>  
+                    </tr>
+                    <tr>
+                      <th style="text-align:center; background-color:#9b9b9b;">#</th> 
+                      <th style="text-align:center; background-color:#9b9b9b;">SERIE</th>
+                      <th style="text-align:center; background-color:#9b9b9b;">RAZA</th>
+                      <th style="text-align:center; background-color:#9b9b9b;">NOMBRE</th>
+                      <th style="text-align:center; background-color:#9b9b9b;">F. REGISTRO</th>
+                      <th style="text-align:center; background-color:#9b9b9b;">F. NACI</th>
+                      <th style="text-align:center; background-color:#9b9b9b;">SEXADA</th>
+                      <th style="text-align:center; background-color:#9b9b9b;">UBICACIÓN</th>
+                      <th style="text-align:center; background-color:#9b9b9b;">ENTRADA</th>
+                      <th style="text-align:center; background-color:#9b9b9b;">SALIDA</th>
+                      <th style="text-align:center; background-color:#9b9b9b;">DISP</th>
+                      <th style="text-align:center; background-color:#9b9b9b;">OBSERVACIÓN</th>
+                    </tr>
+                </thead>
+                <tbody>
+                                            <tr class="text-body-table">
+                          <td>
+                            1
+                          </td>
+                          <td>
+                            A NATA
+                          </td>
+                          <td >
+                            GIRDO
+                          </td>
+                          <td >
+                            A NATA
+                          </td>
+                           <td>
+                             
+                            17-05-2023
+                                                      </td>
+                          <td >
+                             
+                            13-02-2018
+                                                      </td>
+                          <td >
+                                                            NO    
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            20
+                          </td>
+                          <td >
+                            16
+                          </td>
+                          <td >
+                           4
+                          </td>
+                          <td >
+                           SR JESUS SILVA
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            2
+                          </td>
+                          <td>
+                            ALTA ANTONIO
+                          </td>
+                          <td >
+                            HOL
+                          </td>
+                          <td >
+                            ANTONIO
+                          </td>
+                           <td>
+                             
+                            28-02-2024
+                                                      </td>
+                          <td >
+                             
+                            16-10-2016
+                                                      </td>
+                          <td >
+                                                            NO    
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            80
+                          </td>
+                          <td >
+                            75
+                          </td>
+                          <td >
+                           5
+                          </td>
+                          <td >
+                           DOS PAJUELAS USADAS CON LA SERIE 38533
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            3
+                          </td>
+                          <td>
+                            ALTA BEAMING-RED
+                          </td>
+                          <td >
+                            HOL
+                          </td>
+                          <td >
+                            BEAMING-RED
+                          </td>
+                           <td>
+                             
+                            16-05-2025
+                                                      </td>
+                          <td >
+                             
+                            04-10-2020
+                                                      </td>
+                          <td >
+                                                            SI
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            20
+                          </td>
+                          <td >
+                            18
+                          </td>
+                          <td >
+                           2
+                          </td>
+                          <td >
+                           ROJO / SEXADO
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            4
+                          </td>
+                          <td>
+                            ALTA FUGITIVE
+                          </td>
+                          <td >
+                            HOL
+                          </td>
+                          <td >
+                            FUGITIVE
+                          </td>
+                           <td>
+                             
+                            05-04-2024
+                                                      </td>
+                          <td >
+                             
+                            10-10-2018
+                                                      </td>
+                          <td >
+                                                            NO    
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            50
+                          </td>
+                          <td >
+                            3
+                          </td>
+                          <td >
+                           47
+                          </td>
+                          <td >
+                           NEGRO
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            5
+                          </td>
+                          <td>
+                            ALTA INDIGO
+                          </td>
+                          <td >
+                            HOL
+                          </td>
+                          <td >
+                            INDIGO
+                          </td>
+                           <td>
+                             
+                            28-02-2024
+                                                      </td>
+                          <td >
+                             
+                            21-11-2017
+                                                      </td>
+                          <td >
+                                                            NO    
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            60
+                          </td>
+                          <td >
+                            51
+                          </td>
+                          <td >
+                           9
+                          </td>
+                          <td >
+                           DAÑADAS EN TERMO DE TRANSPORTE
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            6
+                          </td>
+                          <td>
+                            ALTA JUMP CUT
+                          </td>
+                          <td >
+                            HOL
+                          </td>
+                          <td >
+                            JUMP CUT
+                          </td>
+                           <td>
+                             
+                            17-02-2025
+                                                      </td>
+                          <td >
+                             
+                            19-01-2019
+                                                      </td>
+                          <td >
+                                                            SI
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            15
+                          </td>
+                          <td >
+                            14
+                          </td>
+                          <td >
+                           1
+                          </td>
+                          <td >
+                           NEGRO / SEXADO
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            7
+                          </td>
+                          <td>
+                            ALTA MAUI
+                          </td>
+                          <td >
+                            HOL
+                          </td>
+                          <td >
+                            MAUI
+                          </td>
+                           <td>
+                             
+                            16-05-2025
+                                                      </td>
+                          <td >
+                             
+                            12-09-2017
+                                                      </td>
+                          <td >
+                                                            SI
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            83
+                          </td>
+                          <td >
+                            20
+                          </td>
+                          <td >
+                           63
+                          </td>
+                          <td >
+                           NEGRO / SEXADO
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            8
+                          </td>
+                          <td>
+                            ALTA NERVE
+                          </td>
+                          <td >
+                            HOL
+                          </td>
+                          <td >
+                            NERVE
+                          </td>
+                           <td>
+                             
+                            17-02-2025
+                                                      </td>
+                          <td >
+                             
+                            30-01-2018
+                                                      </td>
+                          <td >
+                                                            SI
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            81
+                          </td>
+                          <td >
+                            40
+                          </td>
+                          <td >
+                           41
+                          </td>
+                          <td >
+                           NEGRO / SEXADO
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            9
+                          </td>
+                          <td>
+                            ALTA STAFFORD
+                          </td>
+                          <td >
+                            HOL
+                          </td>
+                          <td >
+                            STAFFORD
+                          </td>
+                           <td>
+                             
+                            16-05-2025
+                                                      </td>
+                          <td >
+                             
+                            30-07-2017
+                                                      </td>
+                          <td >
+                                                            SI
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            48
+                          </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                           48
+                          </td>
+                          <td >
+                           NEGRO / SEXADO
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            10
+                          </td>
+                          <td>
+                            BLUEDEVIL
+                          </td>
+                          <td >
+                            HOL
+                          </td>
+                          <td >
+                            BLUEDEVIL
+                          </td>
+                           <td>
+                             
+                            09-10-2023
+                                                      </td>
+                          <td >
+                             
+                            14-09-2017
+                                                      </td>
+                          <td >
+                                                            NO    
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            80
+                          </td>
+                          <td >
+                            44
+                          </td>
+                          <td >
+                           36
+                          </td>
+                          <td >
+                           
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            11
+                          </td>
+                          <td>
+                            BORIS AGAPITO
+                          </td>
+                          <td >
+                            BRA
+                          </td>
+                          <td >
+                            BORIS AGAPITO
+                          </td>
+                           <td>
+                             
+                            17-05-2023
+                                                      </td>
+                          <td >
+                             
+                            13-11-2014
+                                                      </td>
+                          <td >
+                                                            NO    
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            67
+                          </td>
+                          <td >
+                            18
+                          </td>
+                          <td >
+                           49
+                          </td>
+                          <td >
+                           SR JESUS SILVA
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            12
+                          </td>
+                          <td>
+                            DARVISH
+                          </td>
+                          <td >
+                            HOL
+                          </td>
+                          <td >
+                            DARVISH
+                          </td>
+                           <td>
+                             
+                            25-01-2023
+                                                      </td>
+                          <td >
+                             
+                            03-03-2017
+                                                      </td>
+                          <td >
+                                                            NO    
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            78
+                          </td>
+                          <td >
+                            70
+                          </td>
+                          <td >
+                           8
+                          </td>
+                          <td >
+                           25/01/23 COMPRA 20 PAJ / COMPRA EL 17/05/2023 41 PAJUELAS (eran 50 y vinieron 9 de otras paj.) / 27/06/23 RECIBIDAS 17 PAJ.(3 leaf
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            13
+                          </td>
+                          <td>
+                            DIMITRI FIV DA PEZ
+                          </td>
+                          <td >
+                            3/4GIRDO
+                          </td>
+                          <td >
+                            DIMITRI FIV
+                          </td>
+                           <td>
+                             
+                            17-02-2025
+                                                      </td>
+                          <td >
+                             
+                            25-12-2017
+                                                      </td>
+                          <td >
+                                                            NO    
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            30
+                          </td>
+                          <td >
+                            1
+                          </td>
+                          <td >
+                           29
+                          </td>
+                          <td >
+                           
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            14
+                          </td>
+                          <td>
+                            DOLAR
+                          </td>
+                          <td >
+                            PDOSZO
+                          </td>
+                          <td >
+                            DOLLAR
+                          </td>
+                           <td>
+                             
+                            25-01-2023
+                                                      </td>
+                          <td >
+                             
+                            01-02-2020
+                                                      </td>
+                          <td >
+                                                            NO    
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            60
+                          </td>
+                          <td >
+                            58
+                          </td>
+                          <td >
+                           2
+                          </td>
+                          <td >
+                           
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            15
+                          </td>
+                          <td>
+                            EL DORADO
+                          </td>
+                          <td >
+                            HOL
+                          </td>
+                          <td >
+                            DORADO
+                          </td>
+                           <td>
+                             
+                            24-02-2023
+                                                      </td>
+                          <td >
+                             
+                            07-08-2018
+                                                      </td>
+                          <td >
+                                                            NO    
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            20
+                          </td>
+                          <td >
+                            10
+                          </td>
+                          <td >
+                           10
+                          </td>
+                          <td >
+                           Negro
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            16
+                          </td>
+                          <td>
+                            ENTREPRENEUR
+                          </td>
+                          <td >
+                            ANGUS
+                          </td>
+                          <td >
+                            ENTREPRENEUR
+                          </td>
+                           <td>
+                             
+                            25-01-2023
+                                                      </td>
+                          <td >
+                             
+                            23-01-2008
+                                                      </td>
+                          <td >
+                                                            NO    
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            70
+                          </td>
+                          <td >
+                            25
+                          </td>
+                          <td >
+                           45
+                          </td>
+                          <td >
+                           Negro/COMPRADAS 50 PAJUELAS EL 17/05/2023
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            17
+                          </td>
+                          <td>
+                            FIZZY
+                          </td>
+                          <td >
+                            PDOSZO
+                          </td>
+                          <td >
+                            FIZZY
+                          </td>
+                           <td>
+                             
+                            16-12-2024
+                                                      </td>
+                          <td >
+                             
+                            08-05-2018
+                                                      </td>
+                          <td >
+                                                            SI
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            10
+                          </td>
+                          <td >
+                            8
+                          </td>
+                          <td >
+                           2
+                          </td>
+                          <td >
+                           SEXADO
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            18
+                          </td>
+                          <td>
+                            FUSCAO
+                          </td>
+                          <td >
+                            NELOR
+                          </td>
+                          <td >
+                            FUSCAO
+                          </td>
+                           <td>
+                             
+                            17-05-2023
+                                                      </td>
+                          <td >
+                             
+                            14-10-2019
+                                                      </td>
+                          <td >
+                                                            NO    
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            20
+                          </td>
+                          <td >
+                            13
+                          </td>
+                          <td >
+                           7
+                          </td>
+                          <td >
+                           SR JESUS SILVA
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            19
+                          </td>
+                          <td>
+                            HAILED
+                          </td>
+                          <td >
+                            HOL
+                          </td>
+                          <td >
+                            HAILED
+                          </td>
+                           <td>
+                             
+                            18-06-2024
+                                                      </td>
+                          <td >
+                             
+                            05-02-2019
+                                                      </td>
+                          <td >
+                                                            NO    
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            20
+                          </td>
+                          <td >
+                            2
+                          </td>
+                          <td >
+                           18
+                          </td>
+                          <td >
+                           NEGRO
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            20
+                          </td>
+                          <td>
+                            HAKON
+                          </td>
+                          <td >
+                            SM
+                          </td>
+                          <td >
+                            HAKON
+                          </td>
+                           <td>
+                             
+                            09-10-2023
+                                                      </td>
+                          <td >
+                             
+                            28-02-2016
+                                                      </td>
+                          <td >
+                                                            NO    
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            10
+                          </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                           10
+                          </td>
+                          <td >
+                           JESUS SILVA
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            21
+                          </td>
+                          <td>
+                            HOTROD
+                          </td>
+                          <td >
+                            HOL
+                          </td>
+                          <td >
+                            HOTROD
+                          </td>
+                           <td>
+                             
+                            17-05-2023
+                                                      </td>
+                          <td >
+                             
+                            05-09-2013
+                                                      </td>
+                          <td >
+                                                            NO    
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            80
+                          </td>
+                          <td >
+                            47
+                          </td>
+                          <td >
+                           33
+                          </td>
+                          <td >
+                           
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            22
+                          </td>
+                          <td>
+                            JOHN 149D
+                          </td>
+                          <td >
+                            WAGYU
+                          </td>
+                          <td >
+                            JOHN 149D
+                          </td>
+                           <td>
+                             
+                            17-05-2023
+                                                      </td>
+                          <td >
+                             
+                            01-06-2016
+                                                      </td>
+                          <td >
+                                                            NO    
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            5
+                          </td>
+                          <td >
+                            4
+                          </td>
+                          <td >
+                           1
+                          </td>
+                          <td >
+                           SR JESUS SILVA
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            23
+                          </td>
+                          <td>
+                            LL SUGAR ELY MANSO 729/8
+                          </td>
+                          <td >
+                            BRA
+                          </td>
+                          <td >
+                            ELY MANSO 729/8
+                          </td>
+                           <td>
+                             
+                            04-05-2023
+                                                      </td>
+                          <td >
+                             
+                            17-11-1998
+                                                      </td>
+                          <td >
+                                                            NO    
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            30
+                          </td>
+                          <td >
+                            18
+                          </td>
+                          <td >
+                           12
+                          </td>
+                          <td >
+                           
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            24
+                          </td>
+                          <td>
+                            LLA IMPERIO FIV 371
+                          </td>
+                          <td >
+                            3/4GIRDO
+                          </td>
+                          <td >
+                            LLA IMPERIO
+                          </td>
+                           <td>
+                             
+                            17-02-2025
+                                                      </td>
+                          <td >
+                             
+                            24-11-2020
+                                                      </td>
+                          <td >
+                                                            NO    
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            30
+                          </td>
+                          <td >
+                            16
+                          </td>
+                          <td >
+                           14
+                          </td>
+                          <td >
+                           
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            25
+                          </td>
+                          <td>
+                            MILBREW
+                          </td>
+                          <td >
+                            HOL
+                          </td>
+                          <td >
+                            MILBREW
+                          </td>
+                           <td>
+                             
+                            17-05-2023
+                                                      </td>
+                          <td >
+                             
+                            12-11-2018
+                                                      </td>
+                          <td >
+                                                            NO    
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            20
+                          </td>
+                          <td >
+                            9
+                          </td>
+                          <td >
+                           11
+                          </td>
+                          <td >
+                           SR JESUS SILVA
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            26
+                          </td>
+                          <td>
+                            MR POI 656
+                          </td>
+                          <td >
+                            BRA
+                          </td>
+                          <td >
+                            UBER 656
+                          </td>
+                           <td>
+                             
+                            31-03-2023
+                                                      </td>
+                          <td >
+                             
+                            26-12-2010
+                                                      </td>
+                          <td >
+                                                            NO    
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            30
+                          </td>
+                          <td >
+                            13
+                          </td>
+                          <td >
+                           17
+                          </td>
+                          <td >
+                           COMPRADAS EL 17/05/2023 20 PAJUELA
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            27
+                          </td>
+                          <td>
+                            NAIPE BARÃO
+                          </td>
+                          <td >
+                            GIRDO
+                          </td>
+                          <td >
+                            NAIPE BARÃO
+                          </td>
+                           <td>
+                             
+                            16-11-2023
+                                                      </td>
+                          <td >
+                             
+                            09-07-2023
+                                                      </td>
+                          <td >
+                                                            NO    
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            20
+                          </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                           20
+                          </td>
+                          <td >
+                           
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            28
+                          </td>
+                          <td>
+                            NATA FIDALGO
+                          </td>
+                          <td >
+                            5/8GIRDO
+                          </td>
+                          <td >
+                            NATA FIDALGO
+                          </td>
+                           <td>
+                             
+                            01-07-2024
+                                                      </td>
+                          <td >
+                             
+                            13-02-2018
+                                                      </td>
+                          <td >
+                                                            NO    
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            20
+                          </td>
+                          <td >
+                            9
+                          </td>
+                          <td >
+                           11
+                          </td>
+                          <td >
+                           
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            29
+                          </td>
+                          <td>
+                            OBLAK
+                          </td>
+                          <td >
+                            GIRDO
+                          </td>
+                          <td >
+                            OBLAK
+                          </td>
+                           <td>
+                             
+                            16-11-2023
+                                                      </td>
+                          <td >
+                             
+                            12-12-2023
+                                                      </td>
+                          <td >
+                                                            NO    
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            15
+                          </td>
+                          <td >
+                            1
+                          </td>
+                          <td >
+                           14
+                          </td>
+                          <td >
+                           
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            30
+                          </td>
+                          <td>
+                            PODEROSO DE SABANITA
+                          </td>
+                          <td >
+                            BRA
+                          </td>
+                          <td >
+                            POD. SABANITA
+                          </td>
+                           <td>
+                             
+                            18-03-2022
+                                                      </td>
+                          <td >
+                             
+                            30-12-2014
+                                                      </td>
+                          <td >
+                                                            NO    
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            60
+                          </td>
+                          <td >
+                            56
+                          </td>
+                          <td >
+                           4
+                          </td>
+                          <td >
+                           Salida 2022: 42 paj- Salida 2023: 14 paj
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            31
+                          </td>
+                          <td>
+                            RESOLVE
+                          </td>
+                          <td >
+                            ANGUS
+                          </td>
+                          <td >
+                            RESOLVE
+                          </td>
+                           <td>
+                             
+                            17-05-2023
+                                                      </td>
+                          <td >
+                             
+                            30-01-2017
+                                                      </td>
+                          <td >
+                                                            NO    
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            20
+                          </td>
+                          <td >
+                            6
+                          </td>
+                          <td >
+                           14
+                          </td>
+                          <td >
+                           SR JESUS SILVA
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            32
+                          </td>
+                          <td>
+                            SEQUOIA
+                          </td>
+                          <td >
+                            HOL
+                          </td>
+                          <td >
+                            SEQUOIA
+                          </td>
+                           <td>
+                             
+                            25-04-2017
+                                                      </td>
+                          <td >
+                                                      </td>
+                          <td >
+                                                            SI
+                                                      </td>
+                          <td >
+                            -SI-
+                          </td>
+                          <td >
+                            57
+                          </td>
+                          <td >
+                            37
+                          </td>
+                          <td >
+                           20
+                          </td>
+                          <td >
+                           SEXADA
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            33
+                          </td>
+                          <td>
+                            SUPERBOY
+                          </td>
+                          <td >
+                            5/8GIRDO
+                          </td>
+                          <td >
+                            SUPERBOY
+                          </td>
+                           <td>
+                             
+                            01-07-2024
+                                                      </td>
+                          <td >
+                             
+                            01-06-2014
+                                                      </td>
+                          <td >
+                                                            SI
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            30
+                          </td>
+                          <td >
+                            26
+                          </td>
+                          <td >
+                           4
+                          </td>
+                          <td >
+                           SEXADO
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            34
+                          </td>
+                          <td>
+                            V8792-7
+                          </td>
+                          <td >
+                            BRA
+                          </td>
+                          <td >
+                            V8792-7
+                          </td>
+                           <td>
+                             
+                            21-03-2022
+                                                      </td>
+                          <td >
+                             
+                            30-03-2015
+                                                      </td>
+                          <td >
+                                                            NO    
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            50
+                          </td>
+                          <td >
+                            44
+                          </td>
+                          <td >
+                           6
+                          </td>
+                          <td >
+                           Salida 2022: 31 paj- Salida 2023: 13 paj
+                          </td>
+                        </tr>
+                        
+                                            <tr class="text-body-table">
+                          <td>
+                            35
+                          </td>
+                          <td>
+                            WANAKA
+                          </td>
+                          <td >
+                            SM
+                          </td>
+                          <td >
+                            WANAKA
+                          </td>
+                           <td>
+                             
+                            09-10-2023
+                                                      </td>
+                          <td >
+                             
+                            20-03-2017
+                                                      </td>
+                          <td >
+                                                            NO    
+                                                      </td>
+                          <td >
+                            
+                          </td>
+                          <td >
+                            20
+                          </td>
+                          <td >
+                            4
+                          </td>
+                          <td >
+                           16
+                          </td>
+                          <td >
+                           JESUS SILVA
+                          </td>
+                        </tr>
+                        
+                                        
+                    <tr>
+                      <td colspan="7" style="text-align:center; background-color:#9b9b9b;">
+                           <strong>TOTAL</strong> 
+                      </td>
+                      <td  style="text-align:center; background-color:#9b9b9b;">
+                        <strong>1409</strong>
+                      </td>
+                      <td style="text-align:center; background-color:#9b9b9b;" >
+                        <strong>776</strong>
+                      </td>
+                       <td  style="text-align:center; background-color:#9b9b9b;">
+                        <strong>633</strong>
+                      </td>
+                      <td >
+                       
+                      </td>                                
+                    </tr>
+                </tbody>
+            </table>    
+        </div> 
+        <br>
+        <div class="row">
+            <div class="col-6">
+                <table>
+                    <thead>
+                        <tr >
+                            <th colspan="2" style="text-align:center; background-color:#9b9b9b;">
+                                RESUMEN
+                            </th>
+                        </tr>
+                        <tr>
+                            <th style="text-align:center; background-color:#9b9b9b;">
+                                RAZA
+                            </th>
+                            <th style="text-align:center; background-color:#9b9b9b;">
+                                CANT.
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                                                <tr>
+                            <th style="text-align:center;">
+                              GIRDO  
+                            </th>
+                            <th style="text-align:center;">
+                              3  
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th style="text-align:center;">
+                              HOL  
+                            </th>
+                            <th style="text-align:center;">
+                              15  
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th style="text-align:center;">
+                              BRA  
+                            </th>
+                            <th style="text-align:center;">
+                              5  
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th style="text-align:center;">
+                              3/4GIRDO  
+                            </th>
+                            <th style="text-align:center;">
+                              2  
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th style="text-align:center;">
+                              PDOSZO  
+                            </th>
+                            <th style="text-align:center;">
+                              2  
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th style="text-align:center;">
+                              ANGUS  
+                            </th>
+                            <th style="text-align:center;">
+                              2  
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th style="text-align:center;">
+                              NELOR  
+                            </th>
+                            <th style="text-align:center;">
+                              1  
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th style="text-align:center;">
+                              SM  
+                            </th>
+                            <th style="text-align:center;">
+                              2  
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th style="text-align:center;">
+                              WAGYU  
+                            </th>
+                            <th style="text-align:center;">
+                              1  
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th style="text-align:center;">
+                              5/8GIRDO  
+                            </th>
+                            <th style="text-align:center;">
+                              2  
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th style="text-align:center; background-color:#9b9b9b;">
+                                CANT. REGISTROS
+                            </th>
+                            <th>
+                                35
+                            </th>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <br><br><br><br>
+        <div class="row">
+            <div class="col-6">
+                <table>
+                    <thead>
+                       
+                    </thead>
+                    <tbody>
+                         <tr>
+                            <th colspan="2"  style="text-align:center; background-color:#9b9b9b;">
+                                LEYENDA
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th>
+                                BRA
+                            </th>
+                            <th>
+                                BRAHMAN
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th>
+                                HOL
+                            </th>
+                            <th>
+                                HOLSTEIN
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th>
+                                MZO
+                            </th>
+                            <th>
+                                MESTIZO
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th>
+                                MZBRA
+                            </th>
+                            <th>
+                                MESTIZO BRAHMAN
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th>
+                                MZNRE
+                            </th>
+                            <th>
+                                MESTIZO NELORE
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th>
+                                MZPDO
+                            </th>
+                            <th>
+                                MESTIZO PARDO
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th>
+                                MZSIM
+                            </th>
+                            <th>
+                                MESTIZO SIMMENTAL
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th>
+                                MHOLS
+                            </th>
+                            <th>
+                                MESTIZO HOLS
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th>
+                                GIRDO
+                            </th>
+                            <th>
+                                GIROLANDO
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th>
+                                NELOR
+                            </th>
+                            <th>
+                                NELORE
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th>
+                                GYR
+                            </th>
+                            <th>
+                                GYR
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th>
+                                MZGYR
+                            </th>
+                            <th>
+                                MESTIZO GYR
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th>
+                                ANGUS
+                            </th>
+                            <th>
+                                ANGUS
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th>
+                                MZCRA
+                            </th>
+                            <th>
+                                MESTIZO CARORA
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th>
+                                F1PDO
+                            </th>
+                            <th>
+                                F1 PARDO
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th>
+                                PDO
+                            </th>
+                            <th>
+                                PARDO
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th>
+                                F1ANG
+                            </th>
+                            <th>
+                                F1 ANGUS
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th>
+                                F1HOLS
+                            </th>
+                            <th>
+                                F1 HOLSTEIN
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th>
+                                PDOSZO
+                            </th>
+                            <th>
+                                PARDO SUIZO
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th>
+                                NELORE
+                            </th>
+                            <th>
+                                NELORE MOCHO
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th>
+                                WAGYU
+                            </th>
+                            <th>
+                                WAGYU
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th>
+                                SM
+                            </th>
+                            <th>
+                                SIMMENTAL
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th>
+                                3/4GYR
+                            </th>
+                            <th>
+                                3/4 GYR
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th>
+                                5/8GIRDO
+                            </th>
+                            <th>
+                                5/8 GIROLANDO
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th>
+                                3/4GIRDO
+                            </th>
+                            <th>
+                                3/4 GIROLANDO
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th>
+                                MZOANG
+                            </th>
+                            <th>
+                                MESTIZO ANGUS
+                            </th>
+                        </tr>
+                                                <tr>
+                            <th>
+                                MZOGIRDO
+                            </th>
+                            <th>
+                                MESTIZO GIROLANDO
+                            </th>
+                        </tr>
+                                            </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    </body>
+</html>

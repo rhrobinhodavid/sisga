@@ -1,0 +1,3361 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <title>Reporte de Registros de Pesos</title>
+
+        <!-- Fonts -->
+        <!-- <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+        -->
+        
+        <!-- CSS only -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-0evHe/X+R7YkIZDRvuzKMRqM+OrBnVFBL6DOitfPri4tjfHxaWutUpFmBp4vmVor" crossorigin="anonymous">
+
+    
+        <!--<link rel="stylesheet" href="http://localhost/css/admin_custom.css"> -->
+        <!-- Styles -->
+        <style>
+    /*
+    * Estilos del membrete del reporte.
+    */
+    /**********************************/
+    
+    *
+    {
+       font-family: Arial, Helvetica, sans-serif;
+       font-size: 13px;
+    }
+    .title-membrete
+    {
+       font-size: 20px;
+       font-weight: 500;
+       text-align: left;
+       margin-right: 470px; 
+    }
+    .logo
+    {
+        width: 120px;
+    }
+    .logo1{
+        width: 70px;
+    }
+    .title-system
+    {
+       font-size: 13px;
+       font-style: 500;    
+    }
+     
+    .title-report-name
+    {
+        font-size: 13px;
+        font-weight: 500px;
+        font-family: Arial, Helvetica, sans-serif;
+        margin-right: 390px;
+        line-height: 25px;
+    }
+
+    .table > :not(caption) > * > * {
+        padding: .1rem .1rem;
+        border: 1px solid #9b9b9b;
+    }
+
+    /**********************************/
+    /*
+    * Estilos De la tabla
+    */
+
+    th
+    {
+        text-align: center;
+        vertical-align: middle;
+       
+        border: 1px solid #9b9b9b;
+       
+        color: #333;
+        
+        padding-left: 26px;
+        padding-right: 26px;
+        margin-top: 160px;
+        font-size: 12px;
+    } 
+
+
+    td
+    {
+        text-align: center;
+        border: 1px solid #9b9b9b; 
+    }   
+    .resumen-data 
+    {
+       
+        /*background-color: #b7b6b6;*/
+        border:1px solid #9b9b9b;
+        border-radius: 3px; 
+        width: 100%;
+    }
+    .content-resumen-data 
+    {
+      font-size: 12px;
+      line-height: 3;
+      margin-left: 10px;   
+      font-weight: 600;   
+    }
+    .page-break {
+        page-break-after: always;
+    }            
+</style>
+    </head>
+    <body>
+    <!--CABECERA DEL REPORTE --> 
+    <div>
+        <table class="table">
+            <thead> 
+                 
+                <tr></tr>
+                <tr></tr>
+                <tr></tr>
+                <tr></tr> 
+                <tr>
+                    <th style="text-align: left; font-size: 15px; padding-left: 15px; vertical-align: middle; border: none; ">
+                      Agropecuaria La Luna
+                    </th>
+
+                    <th style="text-align: center; font-size: 20px; border: none;">
+                       
+                    </th>     
+                </tr> 
+                <tr>
+                   <th colspan="13" style="text-align:left; font-size: 15px; padding-left: 15px; border: none;"> 
+                        Reporte: Registros de Pesos
+                    </th>
+                    <th style="text-align:center; font-weight: 600; border: none;"> 
+                        SISGA
+                    </th>  
+                </tr>
+                                
+                <tr>
+                        <th style="text-align:left; border: none; background-color: #fff;">
+                            Reporte Filtrado por: 
+                        </th>
+                        <th style="text-align:left; border: none; background-color: #fff;">
+                             
+                             
+
+                                                            Desde: 01-05-2023 |
+                                                                                        Hasta: 30-11-2023 |
+                                                        
+                        </th>
+                        <th style="text-align:center; padding-left: 5px; border: none; background-color: #fff;" > 
+                           Fecha de Reporte: 30-11-2023, 04:11:47
+                        </th>
+                </tr>
+                <tr>
+                        <th style="text-align:left; border: none; background-color: #fff;">
+                            Ordenado por: 
+                        </th>
+                        <th colspan="2" style="text-align:left; border: none; background-color: #fff;">
+                                                           Serie
+                             
+                             
+                              
+                        </th>
+                </tr>
+                <tr>
+                        <th style="text-align:left; border: none; background-color: #fff;">
+                            Reporte Tipo: 
+                        </th>
+                        <th colspan="2" style="text-align:left; border: none; background-color: #fff;">
+                                                            Todos
+                             
+                             
+                             
+                        </th>
+                </tr>
+            </thead>
+        </table>
+
+    </div>
+    <!--FIN DE CABECERA DEL REPORTE -->   
+           
+            <div class="row">
+                <table class="table table-bordered">
+                  <thead>                  
+                    <tr class="title-header-table">
+                      <th style="text-align:center; background-color:#9b9b9b;">#</th>
+                      <th style="text-align:center; background-color:#9b9b9b;">SERIE</th>
+                      <th style="text-align:center; background-color:#9b9b9b;">TIPO</th>
+                      <th style="text-align:center; background-color:#9b9b9b;">CÓD. MADRE</th>
+                      <th style="text-align:center; background-color:#9b9b9b;">FECHA</th>
+                      <th style="text-align:center; background-color:#9b9b9b;">PESO</th>
+                      <th style="text-align:center; background-color:#9b9b9b;">GDP</th>
+                      <th style="text-align:center; background-color:#9b9b9b;">DÍAS</th>
+                      <th style="text-align:center; background-color:#9b9b9b;">PESO GANADO</th>
+                      <th style="text-align:center; background-color:#9b9b9b;">DIF DÍAS</th>
+                      <th style="text-align:center; background-color:#9b9b9b;">¿ES PESO DE DESTETE?</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                                        <tr>
+                        <td>1</td>
+                        <td>
+                            28517
+                        </td>
+                        <td>
+                            TTE
+                        </td>
+                        <td>
+                            3115T
+                        </td>
+                        <td>
+                                                            10-10-2023
+                                                    </td>
+                        <td>
+                          350
+                        </td>
+                        <td>
+                          0.03
+                        </td>
+                        <td>
+                          4819
+                        </td>
+                         <td>
+                          150
+                        </td>
+                         <td>
+                           
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>2</td>
+                        <td>
+                            39753
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            38241
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          258
+                        </td>
+                        <td>
+                          0.04
+                        </td>
+                        <td>
+                          338
+                        </td>
+                         <td>
+                          13.52
+                        </td>
+                         <td>
+                           338
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>3</td>
+                        <td>
+                            39779
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            SUTE
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          244
+                        </td>
+                        <td>
+                          0.11
+                        </td>
+                        <td>
+                          338
+                        </td>
+                         <td>
+                          37.18
+                        </td>
+                         <td>
+                           338
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>4</td>
+                        <td>
+                            39807
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            34537
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          232
+                        </td>
+                        <td>
+                          0.18
+                        </td>
+                        <td>
+                          338
+                        </td>
+                         <td>
+                          60.84
+                        </td>
+                         <td>
+                           338
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>5</td>
+                        <td>
+                            39820
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            35032
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          256
+                        </td>
+                        <td>
+                          0.13
+                        </td>
+                        <td>
+                          338
+                        </td>
+                         <td>
+                          43.94
+                        </td>
+                         <td>
+                           338
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>6</td>
+                        <td>
+                            40016
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            31344
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          245
+                        </td>
+                        <td>
+                          0.22
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          65.78
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>7</td>
+                        <td>
+                            40017
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            3726
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          226
+                        </td>
+                        <td>
+                          0.13
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          38.87
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>8</td>
+                        <td>
+                            40019
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            31055
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          226
+                        </td>
+                        <td>
+                          0.15
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          44.85
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>9</td>
+                        <td>
+                            40021
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            33175
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          236
+                        </td>
+                        <td>
+                          0.16
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          47.84
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>10</td>
+                        <td>
+                            40022
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            33368
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          232
+                        </td>
+                        <td>
+                          0.11
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          32.89
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>11</td>
+                        <td>
+                            40023
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            33130
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          236
+                        </td>
+                        <td>
+                          0.03
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          8.97
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>12</td>
+                        <td>
+                            40025
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            36349
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          243
+                        </td>
+                        <td>
+                          0.13
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          38.87
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>13</td>
+                        <td>
+                            40026
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            37110
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          245
+                        </td>
+                        <td>
+                          0.12
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          35.88
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>14</td>
+                        <td>
+                            40028
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            36193
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          242
+                        </td>
+                        <td>
+                          0.04
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          11.96
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>15</td>
+                        <td>
+                            40030
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            31150
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          244
+                        </td>
+                        <td>
+                          -0.02
+                        </td>
+                        <td>
+                          149
+                        </td>
+                         <td>
+                          -2.98
+                        </td>
+                         <td>
+                           149
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>16</td>
+                        <td>
+                            40034
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            36025
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          242
+                        </td>
+                        <td>
+                          0.1
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          29.9
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>17</td>
+                        <td>
+                            40035
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            36177
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          256
+                        </td>
+                        <td>
+                          0.23
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          68.77
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>18</td>
+                        <td>
+                            40038
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            3810
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          223
+                        </td>
+                        <td>
+                          0.11
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          32.89
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>19</td>
+                        <td>
+                            40042
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            3895
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          244
+                        </td>
+                        <td>
+                          0.15
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          44.85
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>20</td>
+                        <td>
+                            40043
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            31087
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          244
+                        </td>
+                        <td>
+                          0.04
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          11.96
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>21</td>
+                        <td>
+                            40045
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            32179
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          236
+                        </td>
+                        <td>
+                          0.14
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          41.86
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>22</td>
+                        <td>
+                            40050
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            31419
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          248
+                        </td>
+                        <td>
+                          0.09
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          26.91
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>23</td>
+                        <td>
+                            40056
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            36160
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          242
+                        </td>
+                        <td>
+                          -0.02
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          -5.98
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>24</td>
+                        <td>
+                            40059
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            34122
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          243
+                        </td>
+                        <td>
+                          0.13
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          38.87
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>25</td>
+                        <td>
+                            40062
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            33173
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          256
+                        </td>
+                        <td>
+                          0.39
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          116.61
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>26</td>
+                        <td>
+                            40077
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            38672
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          248
+                        </td>
+                        <td>
+                          0.07
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          20.93
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>27</td>
+                        <td>
+                            40079
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            30602
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          244
+                        </td>
+                        <td>
+                          0.15
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          44.85
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>28</td>
+                        <td>
+                            40086
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            36070
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          226
+                        </td>
+                        <td>
+                          0.04
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          11.96
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>29</td>
+                        <td>
+                            40087
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            34032B
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          223
+                        </td>
+                        <td>
+                          0.08
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          23.92
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>30</td>
+                        <td>
+                            40090
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            35412
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          245
+                        </td>
+                        <td>
+                          0.11
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          32.89
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>31</td>
+                        <td>
+                            40093
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            33152
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          244
+                        </td>
+                        <td>
+                          0.12
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          35.88
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>32</td>
+                        <td>
+                            40103
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            35258
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          256
+                        </td>
+                        <td>
+                          0.22
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          65.78
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>33</td>
+                        <td>
+                            40105
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            38321
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          242
+                        </td>
+                        <td>
+                          0.17
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          50.83
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>34</td>
+                        <td>
+                            40109
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            3848
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          244
+                        </td>
+                        <td>
+                          0.15
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          44.85
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>35</td>
+                        <td>
+                            40111
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            35223
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          258
+                        </td>
+                        <td>
+                          0.18
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          53.82
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>36</td>
+                        <td>
+                            40113
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            3819
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          223
+                        </td>
+                        <td>
+                          0.08
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          23.92
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>37</td>
+                        <td>
+                            40126
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            35126
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          258
+                        </td>
+                        <td>
+                          0.24
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          71.76
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>38</td>
+                        <td>
+                            40129
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            36045
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          242
+                        </td>
+                        <td>
+                          0.21
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          62.79
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>39</td>
+                        <td>
+                            40132
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            2226
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          243
+                        </td>
+                        <td>
+                          0.23
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          68.77
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>40</td>
+                        <td>
+                            40139
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            38258
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          244
+                        </td>
+                        <td>
+                          0.16
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          47.84
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>41</td>
+                        <td>
+                            40141
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            33096
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          226
+                        </td>
+                        <td>
+                          0.14
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          41.86
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>42</td>
+                        <td>
+                            40152
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            3812
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          244
+                        </td>
+                        <td>
+                          0.2
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          59.8
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>43</td>
+                        <td>
+                            40155
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            35251
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          243
+                        </td>
+                        <td>
+                          0.23
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          68.77
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>44</td>
+                        <td>
+                            40159
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            38234
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          245
+                        </td>
+                        <td>
+                          0.28
+                        </td>
+                        <td>
+                          152
+                        </td>
+                         <td>
+                          42.56
+                        </td>
+                         <td>
+                           152
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>45</td>
+                        <td>
+                            40164
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            31257
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          248
+                        </td>
+                        <td>
+                          0.34
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          101.66
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>46</td>
+                        <td>
+                            40166
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            34442
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          258
+                        </td>
+                        <td>
+                          0.27
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          80.73
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>47</td>
+                        <td>
+                            40175
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            33154
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          223
+                        </td>
+                        <td>
+                          0.19
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          56.81
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>48</td>
+                        <td>
+                            40178
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            38720
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          242
+                        </td>
+                        <td>
+                          0.08
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          23.92
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>49</td>
+                        <td>
+                            40190
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            36231
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          245
+                        </td>
+                        <td>
+                          0.18
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          53.82
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>50</td>
+                        <td>
+                            40195
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            3880
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          248
+                        </td>
+                        <td>
+                          0.12
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          35.88
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>51</td>
+                        <td>
+                            40204
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            35279
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          236
+                        </td>
+                        <td>
+                          0.12
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          35.88
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>52</td>
+                        <td>
+                            40205
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            32317
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          248
+                        </td>
+                        <td>
+                          0.09
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          26.91
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>53</td>
+                        <td>
+                            40210
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            38715
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          242
+                        </td>
+                        <td>
+                          0.14
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          41.86
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>54</td>
+                        <td>
+                            40216
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            35034
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          258
+                        </td>
+                        <td>
+                          0.16
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          47.84
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>55</td>
+                        <td>
+                            40220
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            31360
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          223
+                        </td>
+                        <td>
+                          0.19
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          56.81
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>56</td>
+                        <td>
+                            40234
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            38159
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          232
+                        </td>
+                        <td>
+                          0
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          0
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>57</td>
+                        <td>
+                            40237
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            32077
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          242
+                        </td>
+                        <td>
+                          0.15
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          44.85
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>58</td>
+                        <td>
+                            40245
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            35137
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          232
+                        </td>
+                        <td>
+                          0.15
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          44.85
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>59</td>
+                        <td>
+                            40250
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            33033
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          244
+                        </td>
+                        <td>
+                          0.17
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          50.83
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>60</td>
+                        <td>
+                            40256
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            34253
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          236
+                        </td>
+                        <td>
+                          0.18
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          53.82
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>61</td>
+                        <td>
+                            40273
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            33410
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          226
+                        </td>
+                        <td>
+                          0.25
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          74.75
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>62</td>
+                        <td>
+                            40280
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            38634
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          242
+                        </td>
+                        <td>
+                          0.23
+                        </td>
+                        <td>
+                          244
+                        </td>
+                         <td>
+                          56.12
+                        </td>
+                         <td>
+                           244
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>63</td>
+                        <td>
+                            40283
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            38561
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          243
+                        </td>
+                        <td>
+                          0.25
+                        </td>
+                        <td>
+                          244
+                        </td>
+                         <td>
+                          61
+                        </td>
+                         <td>
+                           244
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>64</td>
+                        <td>
+                            40284
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            34107
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          232
+                        </td>
+                        <td>
+                          0.17
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          50.83
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>65</td>
+                        <td>
+                            40287
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            35052
+                        </td>
+                        <td>
+                                                            11-09-2023
+                                                    </td>
+                        <td>
+                          242
+                        </td>
+                        <td>
+                          0.17
+                        </td>
+                        <td>
+                          299
+                        </td>
+                         <td>
+                          50.83
+                        </td>
+                         <td>
+                           299
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>66</td>
+                        <td>
+                            40324
+                        </td>
+                        <td>
+                            MTE
+                        </td>
+                        <td>
+                            38691
+                        </td>
+                        <td>
+                                                            10-07-2023
+                                                    </td>
+                        <td>
+                          210
+                        </td>
+                        <td>
+                          0.64
+                        </td>
+                        <td>
+                          280
+                        </td>
+                         <td>
+                          180.04
+                        </td>
+                         <td>
+                           280
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        checked
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>67</td>
+                        <td>
+                            40325
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            38853
+                        </td>
+                        <td>
+                                                            10-07-2023
+                                                    </td>
+                        <td>
+                          206
+                        </td>
+                        <td>
+                          0.63
+                        </td>
+                        <td>
+                          280
+                        </td>
+                         <td>
+                          176.12
+                        </td>
+                         <td>
+                           280
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        checked
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>68</td>
+                        <td>
+                            40327
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            38513
+                        </td>
+                        <td>
+                                                            10-07-2023
+                                                    </td>
+                        <td>
+                          192
+                        </td>
+                        <td>
+                          0.59
+                        </td>
+                        <td>
+                          273
+                        </td>
+                         <td>
+                          161.89
+                        </td>
+                         <td>
+                           273
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        checked
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>69</td>
+                        <td>
+                            40328
+                        </td>
+                        <td>
+                            MTE
+                        </td>
+                        <td>
+                            38532
+                        </td>
+                        <td>
+                                                            10-07-2023
+                                                    </td>
+                        <td>
+                          182
+                        </td>
+                        <td>
+                          0.56
+                        </td>
+                        <td>
+                          273
+                        </td>
+                         <td>
+                          152.06
+                        </td>
+                         <td>
+                           273
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        checked
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>70</td>
+                        <td>
+                            40330
+                        </td>
+                        <td>
+                            MTE
+                        </td>
+                        <td>
+                            38793
+                        </td>
+                        <td>
+                                                            10-07-2023
+                                                    </td>
+                        <td>
+                          210
+                        </td>
+                        <td>
+                          0.66
+                        </td>
+                        <td>
+                          273
+                        </td>
+                         <td>
+                          179.91
+                        </td>
+                         <td>
+                           273
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        checked
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>71</td>
+                        <td>
+                            40331
+                        </td>
+                        <td>
+                            MTE
+                        </td>
+                        <td>
+                            38575
+                        </td>
+                        <td>
+                                                            10-07-2023
+                                                    </td>
+                        <td>
+                          200
+                        </td>
+                        <td>
+                          0.62
+                        </td>
+                        <td>
+                          273
+                        </td>
+                         <td>
+                          170.08
+                        </td>
+                         <td>
+                           273
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        checked
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>72</td>
+                        <td>
+                            40332
+                        </td>
+                        <td>
+                            MTE
+                        </td>
+                        <td>
+                            38731
+                        </td>
+                        <td>
+                                                            10-07-2023
+                                                    </td>
+                        <td>
+                          182
+                        </td>
+                        <td>
+                          0.56
+                        </td>
+                        <td>
+                          273
+                        </td>
+                         <td>
+                          152.06
+                        </td>
+                         <td>
+                           273
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        checked
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>73</td>
+                        <td>
+                            40335
+                        </td>
+                        <td>
+                            MTE
+                        </td>
+                        <td>
+                            38535
+                        </td>
+                        <td>
+                                                            10-07-2023
+                                                    </td>
+                        <td>
+                          202
+                        </td>
+                        <td>
+                          0.65
+                        </td>
+                        <td>
+                          263
+                        </td>
+                         <td>
+                          172
+                        </td>
+                         <td>
+                           263
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        checked
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>74</td>
+                        <td>
+                            40336
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            38781
+                        </td>
+                        <td>
+                                                            10-07-2023
+                                                    </td>
+                        <td>
+                          158
+                        </td>
+                        <td>
+                          0.49
+                        </td>
+                        <td>
+                          263
+                        </td>
+                         <td>
+                          128.08
+                        </td>
+                         <td>
+                           263
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        checked
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>75</td>
+                        <td>
+                            40337
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            38611
+                        </td>
+                        <td>
+                                                            10-07-2023
+                                                    </td>
+                        <td>
+                          160
+                        </td>
+                        <td>
+                          0.49
+                        </td>
+                        <td>
+                          263
+                        </td>
+                         <td>
+                          129.92
+                        </td>
+                         <td>
+                           263
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        checked
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>76</td>
+                        <td>
+                            40339
+                        </td>
+                        <td>
+                            MTE
+                        </td>
+                        <td>
+                            38654
+                        </td>
+                        <td>
+                                                            10-07-2023
+                                                    </td>
+                        <td>
+                          188
+                        </td>
+                        <td>
+                          0.64
+                        </td>
+                        <td>
+                          224
+                        </td>
+                         <td>
+                          142.91
+                        </td>
+                         <td>
+                           224
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        checked
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>77</td>
+                        <td>
+                            40340
+                        </td>
+                        <td>
+                            MTE
+                        </td>
+                        <td>
+                            38506
+                        </td>
+                        <td>
+                                                            10-07-2023
+                                                    </td>
+                        <td>
+                          181
+                        </td>
+                        <td>
+                          0.64
+                        </td>
+                        <td>
+                          221
+                        </td>
+                         <td>
+                          141
+                        </td>
+                         <td>
+                           221
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        checked
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>78</td>
+                        <td>
+                            40343
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            38641
+                        </td>
+                        <td>
+                                                            10-07-2023
+                                                    </td>
+                        <td>
+                          153
+                        </td>
+                        <td>
+                          0.55
+                        </td>
+                        <td>
+                          209
+                        </td>
+                         <td>
+                          113.91
+                        </td>
+                         <td>
+                           209
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        checked
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>79</td>
+                        <td>
+                            40344
+                        </td>
+                        <td>
+                            MTE
+                        </td>
+                        <td>
+                            38859
+                        </td>
+                        <td>
+                                                            10-07-2023
+                                                    </td>
+                        <td>
+                          155
+                        </td>
+                        <td>
+                          0.53
+                        </td>
+                        <td>
+                          209
+                        </td>
+                         <td>
+                          110.98
+                        </td>
+                         <td>
+                           209
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        checked
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>80</td>
+                        <td>
+                            41174
+                        </td>
+                        <td>
+                            MTE
+                        </td>
+                        <td>
+                            29174
+                        </td>
+                        <td>
+                                                            16-05-2023
+                                                    </td>
+                        <td>
+                          55
+                        </td>
+                        <td>
+                          0.26
+                        </td>
+                        <td>
+                          73
+                        </td>
+                         <td>
+                          19
+                        </td>
+                         <td>
+                           70
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        checked
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>81</td>
+                        <td>
+                            41216
+                        </td>
+                        <td>
+                            MTE
+                        </td>
+                        <td>
+                            34288
+                        </td>
+                        <td>
+                                                            16-05-2023
+                                                    </td>
+                        <td>
+                          75
+                        </td>
+                        <td>
+                          0.62
+                        </td>
+                        <td>
+                          60
+                        </td>
+                         <td>
+                          37
+                        </td>
+                         <td>
+                           57
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        checked
+                                                        >
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td>82</td>
+                        <td>
+                            41250
+                        </td>
+                        <td>
+                            MTA
+                        </td>
+                        <td>
+                            35076
+                        </td>
+                        <td>
+                                                            16-05-2023
+                                                    </td>
+                        <td>
+                          50
+                        </td>
+                        <td>
+                          0.29
+                        </td>
+                        <td>
+                          51
+                        </td>
+                         <td>
+                          15
+                        </td>
+                         <td>
+                           48
+                        </td>
+                        <td style="text-align: center;">
+                            <input style="text-align: center;" type="checkbox" name="destetado" disabled="true"
+                                                        checked
+                                                        >
+                        </td>
+                    </tr>
+                                      </tbody>
+                </table>
+            </div>
+            <br>
+            <div class="row">
+                <div class="col-6">
+                    <table class="table table-bordered">
+                        <thead>
+                            <tr>
+                                <th style="text-align:center; background-color:#9b9b9b;">
+                                    RESUMEN
+                                </th>
+                            </tr>
+                        </tbody>
+                        </thead>
+                        <tbody>
+                            
+                    </table>
+                </div>
+            </div> 
+            <br>
+            <div class="row">
+                <div class="col-6">
+                    <table class="table table-bordered">
+                        <thead>
+                            
+                        </thead>
+                        <tbody>
+                            
+                            <tr>
+                                <th style="text-align:center; background-color:#9b9b9b;">
+                                    PESO
+                                </th>
+                                <th style="text-align:center; background-color:#9b9b9b;">
+                                    CANT
+                                </th>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                                                            GENERAL
+                                                                    </td>
+                                <td>
+                                    65
+                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                                                            DESTETE
+                                                                    </td>
+                                <td>
+                                    17
+                                </td>
+                            </tr>
+                                                    </tbody>
+                    </table>
+                </div>
+            </div>
+            <br>
+            <div class="row">
+                <div class="col-6">
+                    <table class="table table-bordered">
+                        <tbody>
+                            <tr>
+                                <th colspan="2" style="text-align:center; background-color:#9b9b9b;">
+                                    PROMEDIOS DE PESAJE
+                                </th>
+                            </tr>
+                            <tr>
+                                <th style="text-align:center; background-color:#9b9b9b;">
+                                    
+                                </th>
+                                <th style="text-align:center; background-color:#9b9b9b;">
+                                    CANT
+                                </th>
+                            </tr>
+                            <tr>
+                                <th>
+                                    PESO
+                                </th>
+                                <td>
+                                    226.2
+                                </td>
+                            </tr>
+                             <tr>
+                                <th>
+                                    GDP
+                                </th>
+                                <td>
+                                     0.23 
+                                </td>
+                            </tr>
+                            <tr>
+                                <th>
+                                    PESO GANADO 
+                                </th>
+                                <td>
+                                    62.69
+                                </td>
+                            </tr>
+                            <tr>
+                                <th>
+                                     DIF. DÍAS 
+                                </th>
+                                <td>
+                                   62.69 
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <br>
+
+             <div class="row">
+                <div class="col-6">
+                    <table class="table table-bordered">
+                        <tbody>
+                            
+                            <tr>
+                                <th style="text-align:center; background-color:#9b9b9b;">
+                                    
+                                </th>
+                                <th style="text-align:center; background-color:#9b9b9b;">
+                                    CANT
+                                </th>
+                            </tr>
+                                                        <tr>
+                                <th>
+                                    TTE
+                                </th>
+                                <td>
+                                    1
+                                </td>
+                            </tr>
+                                                        <tr>
+                                <th>
+                                    MTA
+                                </th>
+                                <td>
+                                    70
+                                </td>
+                            </tr>
+                                                        <tr>
+                                <th>
+                                    MTE
+                                </th>
+                                <td>
+                                    11
+                                </td>
+                            </tr>
+                                                    </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <br>
+            <div class="row">
+                <div class="col-6">
+                    <table class="table table-bordered">
+                        <tbody>
+                            <tr>
+                                <th style="text-align:center; background-color:#9b9b9b;">
+                                   CANTIDAD DE REGISTRO (S) 
+                                </th>
+                                <td>
+                                    82
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <br>
+            <div class="row">
+                <div class="col-6">
+                    <table class="table table-bordered">
+                        <tbody>
+                            <tr>
+                                <th colspan="2" style="text-align:center; background-color:#9b9b9b;">
+                                   LEYENDA
+                                </th>
+                            </tr>
+                                                        <tr>
+                                <th>
+                                   BCO
+                                </th>
+                                <td>
+                                   BECERRO
+                                </td>
+                            </tr>
+                                                        <tr>
+                                <th>
+                                   BCA
+                                </th>
+                                <td>
+                                   BECERRA
+                                </td>
+                            </tr>
+                                                        <tr>
+                                <th>
+                                   MTE
+                                </th>
+                                <td>
+                                   MAUTE
+                                </td>
+                            </tr>
+                                                        <tr>
+                                <th>
+                                   MTA
+                                </th>
+                                <td>
+                                   MAUTA
+                                </td>
+                            </tr>
+                                                        <tr>
+                                <th>
+                                   NLA
+                                </th>
+                                <td>
+                                   NOVILLA
+                                </td>
+                            </tr>
+                                                        <tr>
+                                <th>
+                                   TTE
+                                </th>
+                                <td>
+                                   TORETE
+                                </td>
+                            </tr>
+                                                        <tr>
+                                <th>
+                                   NLA1
+                                </th>
+                                <td>
+                                   NOVILLA 1
+                                </td>
+                            </tr>
+                                                        <tr>
+                                <th>
+                                   NLAP
+                                </th>
+                                <td>
+                                   NOVILLA PREÑADA
+                                </td>
+                            </tr>
+                                                        <tr>
+                                <th>
+                                   NLA1P
+                                </th>
+                                <td>
+                                   NOVILLA 1 PREÑADA
+                                </td>
+                            </tr>
+                                                        <tr>
+                                <th>
+                                   NLA2
+                                </th>
+                                <td>
+                                   NOVILLA 2
+                                </td>
+                            </tr>
+                                                        <tr>
+                                <th>
+                                   VPÑ
+                                </th>
+                                <td>
+                                   VACA PREÑADA
+                                </td>
+                            </tr>
+                                                        <tr>
+                                <th>
+                                   VPBCO (A)
+                                </th>
+                                <td>
+                                   VACA PREÑADA CON BECERRO
+                                </td>
+                            </tr>
+                                                        <tr>
+                                <th>
+                                   VV
+                                </th>
+                                <td>
+                                   VACA VACIA
+                                </td>
+                            </tr>
+                                                        <tr>
+                                <th>
+                                   VJORRA
+                                </th>
+                                <td>
+                                   VACA ESCOTERA O JORRA
+                                </td>
+                            </tr>
+                                                        <tr>
+                                <th>
+                                   VVSC
+                                </th>
+                                <td>
+                                   VACA VACIA SIN CRIA
+                                </td>
+                            </tr>
+                                                        <tr>
+                                <th>
+                                   VVORD
+                                </th>
+                                <td>
+                                   VACA VACIA EN ORDEÑO
+                                </td>
+                            </tr>
+                                                        <tr>
+                                <th>
+                                   VPORD
+                                </th>
+                                <td>
+                                   VACA PREÑADA EN ORDEÑO
+                                </td>
+                            </tr>
+                                                        <tr>
+                                <th>
+                                   TPTE
+                                </th>
+                                <td>
+                                   TORO PADROTE
+                                </td>
+                            </tr>
+                                                        <tr>
+                                <th>
+                                   TRTAJO
+                                </th>
+                                <td>
+                                   TORO RETAJO O VASECTOMIA
+                                </td>
+                            </tr>
+                                                        <tr>
+                                <th>
+                                   NLOCDO
+                                </th>
+                                <td>
+                                   NOVILLO CAPADO
+                                </td>
+                            </tr>
+                                                        <tr>
+                                <th>
+                                   TRO
+                                </th>
+                                <td>
+                                   TORO
+                                </td>
+                            </tr>
+                                                    </tbody>
+                    </table>
+                </div>
+            </div>
+    </body>
+</html>

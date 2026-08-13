@@ -1,0 +1,772 @@
+/*Personalizamos estilos que son necesarios en el tema*/
+
+/*
+**************************************************************************
+Estilos Generales
+**************************************************************************
+*/
+/*Fondo del  navbar */
+
+.navbar-white {
+	background-color: #f8f9fa;
+}
+
+/*Fondo del Body*/
+.content-wrapper {
+    background: #fff;
+}
+
+.text-center
+{
+	text-align: center;
+}
+
+/*-> Damos estilos al paginador*/
+
+.link 
+{
+	padding-bottom: 30px;
+	display: inline-block;
+}
+
+/*-> Estilos para las fichas de Registro*/
+.form-group,
+.form-registro {width: 100%;}
+
+.border-right {border-right:1px solid #eaeaea;}
+.border-bottom { border-bottom: 1px solid #eaeaea;}
+.border-left { border-left: 1px solid #eaeaea;}
+.border-top{ border-top: 1px solid #eaeaea;}
+
+.border-style
+{
+	border: 1px solid #eaeaea;
+	border-radius: 2px;
+	padding: 5px;
+}
+.text-input 
+{
+	margin-bottom: 15px;
+}
+.form-select,
+.form-control 
+{
+	/*width: 97%; */
+	font-size: 12px;
+}
+.form-group
+{
+	padding-left: 10px;
+}
+.bck-ground 
+{
+	background-color: #eaeaea;
+}
+
+.newoculto,
+.entradaoculta,
+.oculto 
+{
+	display: none;
+}
+
+/*Estilos para el campo buscador
+.bootstrap-tagsinput 
+{
+	width:60%;
+	display: grid;
+}
+*/
+.bootstrap-tagsinput .tag {
+	/*margin-right: 6px;*/
+	/*color: #1a1818;*/
+	/*background-color: #c4d4ec;*/
+	border: solid 1px #a4a0a0;
+	border-radius: 3px;
+	margin-right: 2px;
+	color: rgb(8, 8, 8) !important;
+	
+}
+
+.bootstrap-tagsinput .tag [data-role="remove"]::after {
+	content: "x";
+	padding: 0px 2px;
+	background-color: rgba(255, 0, 0, 0.664);
+}
+
+.bootstrap-tagsinput {
+	/*text-align: left;*/
+	/*width: 86%;*/
+	display: block;
+}
+
+
+ .bootstrap-tagsinput input {
+	
+	padding: 0 10px;
+	width: 100%
+	
+}  
+/*Clases para los tipos de lotes en la vista asignar series*/
+/*.form-select,*/
+.check-tipo 
+{
+	width: 97%;
+	margin-bottom: 15px;
+}
+
+.form-check-input-paju {	
+	margin-top: 0.7rem;
+}
+.aling-boton
+{
+	float: right;
+	font-size: 13px;
+	margin: 0px 4px 0px 4px;
+	text-align: right;
+}
+
+.col-descrip
+{
+	width: 65%;
+}
+/*
+**************************************************************************
+Estilos para el paginador
+**************************************************************************
+*/
+.row-list 
+{
+	padding: 12px 0px 12px 0px;
+	margin-left: 0px;
+	margin-right:0px;
+}
+.pagination
+{
+	margin-bottom: 10px;
+}
+
+.card-body > .table {
+	margin-bottom: 10px;
+	font-size: 12px;
+}
+
+/*
+**************************************************************************
+Estilos Para los cards 
+**************************************************************************
+*/
+
+.card-body
+{
+	font-size: 12px;
+}
+/*
+**************************************************************************
+Estilos Para la ficha de Especie 
+**************************************************************************
+*/
+.card-especie 
+{
+	border-radius: 2px;
+	-webkit-box-shadow: 2px 2px 1px 0px rgba(0,0,0,0.75);
+	-moz-box-shadow: 2px 2px 1px 0px rgba(0,0,0,0.75);
+	box-shadow: 2px 2px 1px 0px rgba(17, 17, 17, 0.75);
+	font-size: 12px; 
+	padding: 0px 8px 0px 8px;
+}
+.card-especie-grid 
+{
+	border-radius: 2px;
+	-webkit-box-shadow: 2px 2px 1px 0px rgba(0,0,0,0.75);
+	-moz-box-shadow: 2px 2px 1px 0px rgba(0,0,0,0.75);
+	box-shadow: 2px 2px 1px 0px rgba(17, 17, 17, 0.75);
+	font-size: 12px; 
+	padding: 0px 8px 0px 8px;
+}
+.table-especie 
+{
+	margin: 5px 0px 0px 0px;
+}
+
+/*
+*************************************************************************
+Estilos para el arbo de ascendencia
+*************************************************************************
+*/
+.nodo
+{
+	height: 25px;
+	margin-top: 10px;
+	margin-bottom: 10px;
+	border: 1px solid #eaeaea;
+	border-radius: 3px;
+	padding: 5px;
+	text-align: center;
+}
+
+.div-vacio
+{
+	height: 15px;
+	margin-top: 10px; 
+	margin-bottom:10px;
+}
+.enlace 
+{
+	font-weight: 700;
+}
+
+
+/*
+**************************************************************************
+Estilos Para la ficha de Ganado
+**************************************************************************
+*/
+.title-header {
+	font-size: 12px;
+	font-weight: 700;
+	padding: 10px 0px 10px 0px;
+}
+
+.title-label 
+{
+	font-size: 15px;
+	font-weight: 700;
+}
+.card-ficha-ganado {
+	border-radius: 2px;
+	-webkit-box-shadow: 2px 2px 1px 0px rgba(0,0,0,0.75);
+	-moz-box-shadow: 2px 2px 1px 0px rgba(0,0,0,0.75);
+	box-shadow: 2px 2px 1px 0px rgba(17, 17, 17, 0.75);
+	font-size: 14px;
+}
+.card-parametros-peso {
+	margin-right: 8px;
+	border-radius: 2px;
+	-webkit-box-shadow: 2px 3px 5px 0px rgba(0,0,0,0.75);
+	-moz-box-shadow: 2px 3px 5px 0px rgba(0,0,0,0.75);
+	box-shadow: 2px 3px 3px 0px rgba(17, 17, 17, 0.75);
+	font-size: 14px;
+}
+.card-parametros-tipo {
+	margin-left: 8px;
+	border-radius: 2px;
+	-webkit-box-shadow: 2px 3px 5px 0px rgba(0,0,0,0.75);
+	-moz-box-shadow: 2px 3px 5px 0px rgba(0,0,0,0.75);
+	box-shadow: 2px 3px 3px 0px rgba(17, 17, 17, 0.75);
+	font-size: 15px;
+	font-weight: 500;
+	padding: 0px 0px 10px 10px; 
+}
+.card-ascendencia
+{
+	border-radius: 2px;
+	-webkit-box-shadow: 2px 2px 1px 0px rgba(0,0,0,0.75);
+	-moz-box-shadow: 2px 2px 1px 0px rgba(0,0,0,0.75);
+	box-shadow: 2px 2px 1px 0px rgba(17, 17, 17, 0.75);
+	font-size: 14px;	
+}
+
+.search-table 
+{
+
+	text-align: -moz-right;
+	margin-top: 8px;
+	margin-bottom: 8px;
+	margin-right: 8px; /*20px*/
+}
+
+
+/*
+**************************************************************************
+Estilos Para la tabla de finca. 
+**************************************************************************
+*/
+.column-space
+{
+	padding: 5px;
+}
+.table-fincas 
+{
+	font-size: 12px;
+}
+
+/*
+**************************************************************************
+Estilos Para la ficha de Tipologia 
+**************************************************************************
+*/
+.title-table{
+	font-size: 13px; 
+	font-weight: 700;
+
+}
+.text-body-table
+{
+	font-size: 12px; 
+}
+
+.table-tipologia 
+{
+	font-size: 12px;
+	margin-top: 10px;	
+} 
+.parameter-input
+{
+	text-align: left; 
+}
+.col-parm
+{
+	width: 18%;
+}
+
+.title-tipo
+{
+	font-size: 12px;
+	font-weight: 700;
+	margin: 5px 0px 5px 0px;
+
+}
+/*
+**************************************************************************
+Estilos Para las tablas
+**************************************************************************
+*/
+.col-funcion{width: 32%;}
+
+.card-title
+{
+	padding: 2px 0px 2px 0px;
+	margin-left: 8px; 
+	font-size: 15px;
+	font-weight: 600;
+} 
+
+/*
+**************************************************************************
+Estilos Para la tabla de reporte transferencia. 
+**************************************************************************
+*/
+
+.title-filed
+{
+	font-weight: 700;
+	font-size: 11.5px;
+}
+.width-field 
+{
+	width: 100%; 
+}
+
+.btn-ver
+{
+	margin-top: 30px;
+	margin-right: 5px;	
+}
+
+/*
+*************************************************************************
+Estilos para las celdas del Progreso de la Temporada
+*
+*/
+
+.celda
+{
+	font-weight: 900;
+	text-align: center;
+}
+.color-celo{color: #f2571a !important;}
+.color-palpaciones{color: #fd7e14 !important;}
+.color-servicios{color: #17a2b8 !important;}
+.color-prenhez{color: #007bff !important;}
+.color-parto{color: #28a745 !important;}
+.color-aborto{color: #dc3545 !important;}
+
+
+/*
+***************************************************************************
+Esilos para el btón action de la tabla de lote de monta.
+*
+*/
+
+/*.dropdown-menu 
+{
+	left:-100px;
+}
+*/
+.text-pre {color:#63b8b8;}
+.text-ser {color:#bd8a8a;}
+.text-par {color:#af9cd6;}
+.text-abo {color:#e36c5f;}
+.tex-pnc {color: #99a3a4;}
+
+
+.bg-pre
+{
+	background-color: #97d6d6;
+}
+.bg-ser
+{
+	background-color: #d7c3c3;
+}
+.bg-par
+{
+	background-color: #d2cae2;
+}
+
+.bg-abo
+{
+	background-color: #ecada6;
+}
+.bg-pnc
+{
+	background-color: #aab7b8;
+}
+
+.title-label
+{
+	font-size: 14px; 
+}
+
+.navbar-nav  .user-menu .dropdown-menu {
+	border-top-left-radius: 0;
+	border-top-right-radius: 0;
+	padding: 0;
+	width: 214px !important;
+	left: -84% !important;
+}
+
+.body-img 
+{
+
+  background-size: cover;
+  background-position: center;
+       
+}
+
+.bg-footer 
+{
+	background-color: #eeebeb !important;
+}
+
+.min-cards 
+{
+	margin-top: 2%;
+}
+
+
+/*
+**************************************************************************
+Estilos Responsive
+**************************************************************************
+*/
+
+@media (min-width: 200px) and (max-width: 768px)
+{
+
+	.finca-table 
+	{
+		margin-left: auto;
+		margin-right: auto;
+		margin-top: 30% !important;
+		margin-bottom: 11%;
+	}
+
+	.navbar .navbar-nav li
+	{
+		font-size: 13px;
+	} 
+
+	.min-cards
+	{
+		margin-top: 4%;
+	}
+
+	.min-cards-mobil
+	{
+		width: 100%;
+	}
+
+}
+
+.family-tree {
+  width: 750px;
+  /*display:block;*/
+  margin: 16px auto;
+}
+
+.family-tree .tree-nodo {
+  float:left;
+  width: 25%;
+  height: 260px;
+  position:relative;
+  /*margin-top: 20px;*/
+}
+
+.family-tree .tree-ejemplar {
+  width: 100%;
+  height:200px;
+  display: block;
+  position:relative;
+  border-right:1px solid gray;
+  margin:62px 0;
+}
+
+.family-tree .tree-padres {
+  width: 100%;
+  height:100px;
+  display: block;
+  position:relative;
+  margin:40px 0;
+  border-right:1px solid gray;
+}
+.family-tree .tree-abuelos {
+  width: 100%;
+  height:50px;
+  display: block;
+  position:relative;
+  margin:24px 0;
+}
+
+.family-tree p {
+  line-height: normal;
+  padding: 0 15px;
+  width: 100%;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  /*
+  para asignar recuadro a cada nombre
+  border:1px solid silver;
+  eliminar los demás bordes
+  */ 
+}
+
+.family-tree .tree-bisabuelos {
+  width: 100%;
+  height:28px;
+  display: block;
+  position:relative;
+  /*margin:5px 0;*/
+  border-left: 1px solid #808080;
+}
+
+/*Estilos de los cards*/
+
+.card 
+{
+	border-radius: 0rem;
+	box-shadow: none;
+}
+
+.column-header-table 
+{
+	background-color:  #fff   !important; /*#d7f5b0; #eef5dc*/ 
+}
+
+.info-box 
+{
+	border-radius:0px;  
+}
+
+
+input[type="date"]::-webkit-input-placeholder{ visibility: hidden !important; }
+
+
+/*Estilos para los Select de Selección multiples*/
+
+.select2-container .select2-search--inline .select2-search__field {
+	font-size: 80% !important;
+}
+
+.block-fieldset
+{
+	padding-left: 2%;
+	padding-right: 2%;
+	border: 1px solid #eaeaea;
+
+}
+
+.personal-report
+{
+	background: #f4f4f4;
+}
+
+/*->> Dimensiones de la imagen del modal <<--*/
+.dimension{
+	width: 100%;
+}
+
+.ui-datepicker-month,
+.ui-datepicker-calendar {
+        display: none;
+}
+
+.select2-container--default .select2-selection--multiple .select2-selection__choice {
+	color: #000;
+} 
+
+ 
+.btn-app {
+  border-radius: 3px;
+  background-color: #f8f9fa;
+  border: 1px solid #ddd;
+  color: #6c757d;
+  font-size: 12px;
+  height: 60px;
+  margin: 0 0 10px 10px;
+  min-width: 80px;
+  padding: 15px 5px;
+  position: relative;
+  text-align: center;
+}
+
+div.dropdown-menu{
+	left: -10rem !important;
+}
+
+.navbar-expand .navbar-nav .dropdown-menu {
+  width: 280px;
+}
+.dropdown-header{
+	text-align: center;
+}
+
+.input-width{
+	width: 80%;
+}
+.backgroundfieldset{
+	background: #f7f7f7;
+}
+.cantsalida{
+	border-color: #2525f0;
+}
+
+
+/*Estilo para la validacion del Formulario*/
+
+.error-input {
+    border: 2px solid #ff4d4d !important;
+    background-color: #fff2f2;
+}
+
+.description-graf{
+	font-size: 14px;
+}
+
+/*estilos de Campo en Modulo de Jornada de Palpacion*/
+.custom-multiselect {
+    position: relative;
+    width: 100%;
+    font-family: sans-serif;
+}
+
+.select-box {
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    padding: 8px;
+    min-height: 38px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+}
+
+.selected-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.badge-pill {
+    background-color: #e9ecef;
+    border: 1px solid #dee2e6;
+    border-radius: 12px;
+    padding: 2px 10px;
+    font-size: 0.85rem;
+    display: flex;
+    align-items: center;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background: white;
+    width: 100%;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    z-index: 1000;
+    border-radius: 0 0 4px 4px;
+}
+
+.search-container {
+    padding: 8px;
+    border-bottom: 1px solid #eee;
+}
+
+.search-container input {
+    width: 100%;
+    padding: 6px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.options-list {
+    max-height: 200px;
+    overflow-y: auto;
+    padding: 5px;
+}
+
+.option-item {
+    display: flex;
+    align-items: center;
+    padding: 8px;
+    cursor: pointer;
+}
+
+.option-item:hover { background: #f8f9fa; }
+.option-item input { margin-right: 10px; }
+
+/* Mostrar dropdown */
+.show { display: block; }
+
+/*Estilos colocados para la tabla de registro de finca*/
+
+/* Contenedor de la tabla */
+.table-fincas {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-family: sans-serif;
+}
+
+.table-fincas th, .table-fincas td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+/* Contenedor flexible para los chips */
+.tags-container {
+    display: flex;
+    flex-wrap: wrap; /* Permite que los tags bajen a la siguiente línea si no caben */
+    gap: 6px;        /* Espacio entre los tags */
+}
+
+/* Estilo base del tag */
+.tag {
+    padding: 4px 10px;
+    border-radius: 12px; /* Redondeado moderno */
+    font-size: 0.85rem;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+/* Paleta de colores para los tipos de propósito */
+.tag-cria { background-color: #d1f7e0; color: #0a5f38; }
+.tag-ceba { background-color: #fff3c4; color: #856404; }
+.tag-genetica { background-color: #d1e7ff; color: #084298; }
+.tag-leche { background-color: #ffe0e6; color: #842029; }
+.tag-doble-proposito { background-color: #e2e3e5; color: #41464b; }
+

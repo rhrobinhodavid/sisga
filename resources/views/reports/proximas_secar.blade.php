@@ -1,0 +1,417 @@
+@extends('layouts.layouts')
+
+@section('title', 'SISGA | Reporte Series Próximas a Secar')
+
+@section('content')
+    <!--CABECERA DEL REPORTE --> 
+    <div>
+        <table class="table">
+            <thead> 
+                @if($formato=="html" or $formato=="Pdf")
+                <tr>
+                       <th rowspan="2" style="text-align: left; font-size: 10px; width:8%; border: none; background-color:#fff;">
+                            <!--<img class="card-img-top logo" src="{{asset($finca->url_logo) }}">
+                          
+                            <img class="card-img-top logo" src="{{public_path().$logoFinca}}" alt="Logo de la Finca" width="110" height="50">-->
+
+                            <img class="card-img-top logo" src="{{asset($logoFinca)}}" alt="Logo de la Finca" width="110" height="50">
+                           
+                       </th>
+                       <th style="text-align: left; font-size: 18px; padding-left: 13px; vertical-align: bottom; border: none; background-color: #fff;">
+                          {{$finca->nombre}}
+                       </th>
+                       <th style="text-align: center; font-size: 20px; width:25%; border: none; background-color: #fff;">
+                            <!--
+                                <img class="card-img-top logo1" src="{{public_path().'/imagenes/sisga_logo.png'}}" alt="SISGA" width="90" height="50">-->
+                                <img class="card-img-top logo1" src="{{asset($logoSistema)}}" alt="SISGA" width="90" height="50">
+                        
+                       </th>     
+                </tr> 
+                <tr>
+                   <th style="text-align:left; font-size: 15px; padding-left: 13px; border: none; background-color: #fff;"> 
+                        Reporte: Series Próximas a Secar
+                    </th>
+                    <th style="text-align:center; border: none; background-color: #fff;"> 
+                        SISGA
+                    </th>  
+                </tr>
+                @else 
+                <tr></tr>
+                <tr></tr>
+                <tr></tr>
+                <tr></tr> 
+                <tr>
+                    <th style="text-align: left; font-size: 15px; padding-left: 15px; vertical-align: middle; border: none; ">
+                      {{$finca->nombre}}
+                    </th>
+
+                    <th style="text-align: center; font-size: 20px; border: none;">
+                       
+                    </th>     
+                </tr> 
+                <tr>
+                   <th colspan="13" style="text-align:left; font-size: 15px; padding-left: 15px; border: none;"> 
+                        Reporte: Series Próximas a Secar
+                    </th>
+                    <th style="text-align:center; font-weight: 600; border: none;"> 
+                        SISGA
+                    </th>  
+                </tr>
+                @endif
+                
+                <tr>
+                    <th style="text-align:left; border: none; background-color: #fff;">
+                        Reporte Filtrado por: 
+                    </th>
+                    <th style="text-align:left; border: none; background-color: #fff;">
+                            @if(!is_null($r_serie))
+                                Serie: {{$r_serie}} 
+                            @endif 
+                            @if(!is_null($r_tipo))
+                                Tipología: {{$r_tipo}} 
+                            @endif
+                           
+                            @if(!is_null($r_fcupdesde))
+                                Fecha de Último Parto Desde:  {{\Carbon\Carbon::parse($r_fcupdesde)->format('d-m-Y')}}
+                            @endif
+
+                            @if(!is_null($r_fcuphasta))
+                                Fecha de Último Parto Hasta: {{\Carbon\Carbon::parse($r_fcuphasta)->format('d-m-Y')}}
+                            @endif 
+
+                            @if(!is_null($r_fproxdesde))
+                                Fecha Próxima a Secar Desde:  {{\Carbon\Carbon::parse($r_fproxdesde)->format('d-m-Y')}}
+                            @endif
+
+                            @if(!is_null($r_fproxhasta))
+                                Fecha Próxima a Secar Hasta: {{\Carbon\Carbon::parse($r_fproxhasta)->format('d-m-Y')}}
+                            @endif 
+
+                            @if(!is_null($r_ida))
+                                Fecha Próxima a Secar Hasta: {{\Carbon\Carbon::parse($r_ida)->format('d-m-Y')}}
+                            @endif
+
+                            @if(!is_null($r_iep))
+                                Fecha Próxima a Secar Hasta: {{\Carbon\Carbon::parse($r_iep)->format('d-m-Y')}}
+                            @endif
+                    </th>
+                    <th style="text-align:center; padding-left: 5px; border: none; background-color: #fff;" > 
+                       Fecha de Reporte: {{\Carbon\Carbon::parse($fechadereporte )->format('d-m-Y, h:m:s')}}
+                    </th>
+                </tr>
+                <tr>
+                    <th style="text-align:left; border: none; background-color: #fff;">
+                        Ordenado por: 
+                    </th>
+                    <th colspan="2" style="text-align:left; border: none; background-color: #fff;">
+                        @if($r_orden=="ordenserie")
+                           Serie
+                        @endif 
+                        @if($r_orden=="sganims.chipt_id")
+                            N° Chip
+                        @endif 
+                        @if($r_orden=="sganims.tipo")
+                            Tipología
+                        @endif 
+                        @if($r_orden=="sganims.fecup")
+                            Fecha de Último Parto
+                        @endif 
+                        @if($r_orden=="sganims.lprod")
+                            Lote de Producción
+                        @endif 
+                        @if($r_orden=="sgprenhezs.intestpar")
+                            IEP
+                        @endif 
+                        @if($r_orden=="sgprenhezs.intdiaabi")
+                            IDA
+                        @endif 
+                        @if($r_orden=="fechaproxsecado")
+                            Fecha Próxima de Secado
+                        @endif
+
+                        @if($r_orden=="tiempolact")
+                            Tiempo de Lactancia
+                        @endif
+
+
+                        de Forma
+                            @if($r_ordertype=="ASC")
+                                Ascendente
+                            @endif 
+
+                            @if($r_ordertype=="DESC")
+                                Descendente
+                            @endif 
+                    </th>
+                </tr>
+            </thead>
+        </table>
+    </div>
+    <!--FIN DE CABECERA DEL REPORTE -->    
+
+    <div>
+        <table class="table table-bordered">
+            <thead>  
+              
+            </thead>
+                <tbody>
+                     <tr>
+                   <th style="text-align: center; background-color: #9b9b9b;">
+                      #
+                   </th>
+                   <th style="text-align: center; background-color: #9b9b9b;">
+                      SERIE 
+                   </th>
+                   <th style="text-align: center; background-color: #9b9b9b;">
+                      CHIP N° 
+                   </th>
+                   <th style="text-align: center; background-color: #9b9b9b;">
+                      TIPOLOGÍA
+                   </th>
+                   <th style="text-align: center; background-color: #9b9b9b;">
+                      ÚLT. PREÑEZ
+                   </th>
+                   <th style="text-align: center; background-color: #9b9b9b;">
+                      ÚLT. PARTO
+                   </th>
+                   <th style="text-align: center; background-color: #9b9b9b;">
+                      FECHA EN PROD
+                   </th>
+                   <th style="text-align: center; background-color: #9b9b9b;">
+                      LOTE PROD
+                   </th>
+                   <th style="text-align: center; background-color: #9b9b9b;">
+                      DÍAS DE LACTANCIA 
+                   </th>
+                   <th style="text-align: center; background-color: #9b9b9b;">
+                      AVG
+                   </th>
+                   <th style="text-align: center; background-color: #9b9b9b;">
+                      IEP
+                   </th>
+                   <th style="text-align: center; background-color: #9b9b9b;">
+                      IDA
+                   </th>
+                   <th style="text-align: center; background-color: #9b9b9b;">
+                      IEE
+                   </th>
+                   <th style="text-align: center; background-color: #9b9b9b;">
+                      PRÓXIMA SECAR
+                   </th>
+                    <th style="text-align: center; background-color: #9b9b9b;">
+                      STATUS
+                   </th>
+               </tr>
+                @foreach($proxSecar as $item)
+                <tr>
+                    <td style="text-align:center;"> 
+                        {{$loop->iteration}}
+                    </td>
+                    <td style="text-align:center;"> 
+                        {{$item->serie}}
+                    </td>
+                    <td style="text-align:center;"> 
+                        {{$item->chipt_id}}
+                    </td>
+                    <td style="text-align:center;">
+                        {{$item->nomenclatura}}
+                    </td>
+                    <td style="text-align:center;">
+                        @if( !is_null($item->fepre) )
+                            {{\Carbon\Carbon::parse($item->fepre)->format('d-m-Y')}}
+                        @endif
+                    </td>
+                    <td style="text-align:center;">
+                        @if( !is_null($item->fecup) )
+                            {{\Carbon\Carbon::parse($item->fecup)->format('d-m-Y')}}
+                        @endif
+                    </td>
+
+                     <td style="text-align:center;">
+                        @if( !is_null($item->fecprod) )
+                            {{\Carbon\Carbon::parse($item->fecprod)->format('d-m-Y')}}
+                        @endif
+                    </td>
+
+                    <td style="text-align:center;">
+                        {{$item->lprod}}
+                    </td>
+                    <td style="text-align:center;">
+                       {{$item->tiempolact}}
+                    </td>
+
+                    <td style="text-align:center;">
+                     @foreach($sgLecasProm as $sgleca)   
+                        @if($sgleca->id_serie == $item->id)
+                            {{$sgleca->prompesaje}}
+                        @endif
+                      @endforeach  
+                    </td>
+
+                    <td style="text-align:center;">
+                       {{$item->intestpar}}
+                    </td>
+                    <td style="text-align:center;">
+                       @if(is_null($item->pre_culminada))
+                        {{$item->intdiaabi}}
+                       @else
+                        {{$item->idacal}}
+                       @endif
+                    </td>
+                    <td style="text-align:center;">
+                       @if(!is_null($item->latestsgdatosvidas))
+                        {{$item->latestsgdatosvidas->iee}}
+                       @endif 
+                    </td>
+                    <td style="text-align:center;">
+                        @if( !is_null($item->fechaproxsecado) && is_null($item->pre_culminada))
+                            {{\Carbon\Carbon::parse($item->fechaproxsecado)->format('d-m-Y')}}
+                        @endif
+
+                    </td>
+                    <td style="text-align:center;">
+                        @if(!is_null($item->pre_culminada))
+                            @if( $item->tiempolact >= $diasSecado) 
+                                Apta para secado
+                            @endif
+                        @endif
+                    </td>
+                </tr>  
+              @endforeach                                       
+            </tbody>
+        </table>
+    </div>
+   
+    <div class="row">
+        <div class="col-6">
+            <table class="table table-bordered">
+                <tbody>
+                    <tr>
+                        <th style="text-align:center; background-color: #9b9b9b;">
+                            RESUMEN
+                        </th>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-6">
+            <table class="table table-bordered">
+                <tbody>
+                    <tr>
+                        <th style="text-align:center; background-color: #9b9b9b;">
+                            VIENTRES A SECAR POR LOTE DE PRODUCCIÓN
+                        </th>
+                        <th style="text-align:center; background-color: #9b9b9b;">
+                            CANTIDAD 
+                        </th>
+                    </tr>
+                        @foreach($proxSecar->countBy('lprod') as $key => $value)
+                        <tr>
+                            <td style="text-align:left;">
+                               {{$key}} 
+                            </td>
+                            <td>
+                               {{$value}} 
+                            </td>
+                        </tr>
+                        @endforeach
+                    <tr>
+                        <th>
+                            TOTAL 
+                        </th>
+                        <td>
+                            {{$proxSecar->count()}}
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+
+    <br>
+    <div class="row">
+        <div class="col-6">
+            <table class="table table-bordered">
+                <tbody>
+                    <tr>
+                        <th style="text-align:center; background-color: #9b9b9b;">
+                            LEYENDA
+                        </th>                        
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-6">
+            <table class="table table-bordered">
+                <tbody>
+                    <tr>
+                        <th style="text-align:left;">
+                            AVG
+                        </th>  
+                         <td style="text-align:left;">
+                            Average o promedio; muestra en Litros el promedio de leche que produce en total cada vientre. 
+                        </td>                        
+                    </tr>
+                    <tr>
+                        <th style="text-align:left;">
+                            IEP
+                        </th>  
+                         <td style="text-align:left;">
+                            Intervalo entre parto se define como el número medio de días que transcurren entre un parto y el siguiente. 
+                        </td>                        
+                    </tr>
+                    <tr>
+                        <th style="text-align:left;">
+                            IDA
+                        </th>  
+                        <td style="text-align:left">
+                            Intervalo entre Días Abierto, se define como el número de días que transcurren desde el parto hasta su próxima preñez. 
+                        </td>                        
+                    </tr>
+                    <tr>
+                        <th style="text-align:left;">
+                            IEE
+                        </th>  
+                        <td style="text-align:left;">
+                            Intervalo entre Evento, se define como el número de días que han transcurrido desde un evento a otro, como por ejemplo, registro de preñez, aborto, parto entre otros.
+                        </td>                        
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-6">
+            <table class="table table-bordered">
+                <tbody>
+                    <tr>
+                        <th style="text-align:center; background-color: #9b9b9b;">
+                            TIPOLOGÍA
+                        </th>  
+                         <th style="text-align:center; background-color: #9b9b9b;">
+                            DESCRIPCIÓN
+                        </th>                        
+                    </tr>
+                    @foreach($tipologia as $item)
+                    <tr>
+                        <td style="text-align:left;">
+                            {{$item->nomenclatura}}
+                        </td>  
+                         <td style="text-align:left;">
+                            {{$item->nombre_tipologia}}
+                        </td>                        
+                    </tr>
+                    @endforeach
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+ 
+@stop

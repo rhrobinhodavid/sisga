@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <title>SISGA | Reporte Analítico de Peso</title>
+
+        <!-- Fonts -->
+        <!-- <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+        -->
+        
+        <!-- CSS only -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-0evHe/X+R7YkIZDRvuzKMRqM+OrBnVFBL6DOitfPri4tjfHxaWutUpFmBp4vmVor" crossorigin="anonymous">
+
+    
+        <!--<link rel="stylesheet" href="http://localhost/css/admin_custom.css"> -->
+        <!-- Styles -->
+        <style>
+        /*
+        * Estilos del membrete del reporte.
+        */
+        /**********************************/
+        
+        *
+        {
+           font-family: Arial, Helvetica, sans-serif;
+           font-size: 13px;
+        }
+        .title-membrete
+        {
+           font-size: 20px;
+           font-weight: 500;
+           text-align: left;
+           margin-right: 470px; 
+        }
+        .logo
+        {
+            width: 120px;
+            height: 90px;
+        }
+        .logo1{
+            width: 70px;
+        }
+        .title-system
+        {
+           font-size: 13px;
+           font-style: 500;    
+        }
+         
+        .title-report-name
+        {
+            font-size: 13px;
+            font-weight: 500px;
+            font-family: Arial, Helvetica, sans-serif;
+            margin-right: 390px;
+            line-height: 25px;
+        }
+
+        .table > :not(caption) > * > * {
+            padding: .1rem .1rem;
+            border: 1px solid #9b9b9b;
+        }
+
+        /**********************************/
+        /*
+        * Estilos De la tabla
+        */
+
+        th
+        {
+            text-align: center;
+            vertical-align: middle;
+           
+            border: 1px solid #9b9b9b;
+           
+            color: #333;
+            
+            padding-left: 26px;
+            padding-right: 26px;
+            margin-top: 160px;
+            font-size: 12px;
+        } 
+
+
+        td
+        {
+            text-align: center;
+            border: 1px solid #9b9b9b; 
+        }   
+        .resumen-data 
+        {
+           
+            /*background-color: #b7b6b6;*/
+            border:1px solid #9b9b9b;
+            border-radius: 3px; 
+            width: 100%;
+        }
+        .content-resumen-data 
+        {
+          font-size: 12px;
+          line-height: 3;
+          margin-left: 10px;   
+          font-weight: 600;   
+        }
+        .page-break {
+            page-break-after: always;
+        }            
+        </style>
+    </head>
+    <body>
+    <!--CABECERA DEL REPORTE --> 
+    <div>
+        <table class="table">
+            <thead> 
+                 
+                <tr></tr>
+                <tr></tr>
+                <tr></tr>
+                <tr></tr> 
+                <tr>
+                    <th style="text-align: left; font-size: 15px; padding-left: 15px; vertical-align: middle; border: none; ">
+                      Agropecuaria La Luna
+                    </th>
+
+                    <th style="text-align: center; font-size: 20px; border: none;">
+                       
+                    </th>     
+                </tr> 
+                <tr>
+                   <th colspan="13" style="text-align:left; font-size: 15px; padding-left: 15px; border: none;"> 
+                        Reporte: Analítico de Peso
+                    </th>
+                    <th style="text-align:center; font-weight: 600; border: none;"> 
+                        SISGA
+                    </th>  
+                </tr>
+                                
+                <tr>
+                        <th style="text-align:left; border: none; background-color: #fff;">
+                            Reporte Filtrado por: 
+                        </th>
+                        <th style="text-align:left; border: none; background-color: #fff;">
+                             
+                             
+                             
+                                                            Sexo:                                 HEMBRA
+                                 |
+                             
+
+                                                            Tipología: MTA,NLA
+                             
+
+
+                        </th>
+                        <th style="text-align:center; padding-left: 5px; border: none; background-color: #fff;" > 
+                           Fecha de Reporte: 04-11-2024, 11:11:59
+                        </th>
+                </tr>
+                <tr>
+                        <th style="text-align:left; border: none; background-color: #fff;">
+                            Ordenado por: 
+                        </th>
+                        <th colspan="2" style="text-align:left; border: none; background-color: #fff;">
+                             
+                             
+                             
+                             
+                             
+                             
+                             
+                             
+                             
+                             
+                             
+                            De Forma 
+                                                           Ascendente
+                             
+                            
+                              
+                        </th>
+                </tr>
+            </thead>
+        </table>
+    </div>
+    <!--FIN DE CABECERA DEL REPORTE -->
+    
+    <div class="row">
+        <div class="col">
+            <table class="table table-bordered">
+                <thead>  
+                    <tr>
+                        <th style="text-align:center; background-color: #9b9b9b;">
+                            ANALÍTICO DE PESOS 
+                        </th>
+                    </tr>                            
+                </thead>
+            </table>
+        </div>
+    </div>
+
+    <br>
+    <!-- Tabla pesos ajustados -->
+    <div class="row">
+        <div class="col">
+            <table class="table table-bordered">
+           <thead>      
+                <tr>
+                    <th colspan="11" style="text-align:center; background-color: #9b9b9b;">PESOS AJUSTADOS</th>    
+                </tr>            
+                <tr class="title-header-table">
+                  <th style="text-align:center; background-color: #eaeaea;">#</th>
+                  <th style="text-align:center; background-color: #eaeaea;">SERIE</th>
+                  <th style="text-align:center; background-color: #eaeaea;">SEXO</th>
+                  <th style="text-align:center; background-color: #eaeaea;">TIPOLOGÍA</th>
+                  <th style="text-align:center; background-color: #eaeaea;">CÓD. MADRE</th>
+                  <th style="text-align:center; background-color: #eaeaea;">DÍAS AL DESTETE</th>
+                  <th style="text-align:center; background-color: #eaeaea;">PESO DESTETE</th>
+                  <th style="text-align:center; background-color: #eaeaea;">Pa. 205 (KG)</th>
+
+                  <th style="text-align:center; background-color: #eaeaea;">Pa. 365 (KG)</th>
+                  <th style="text-align:center; background-color: #eaeaea;">Pa. 540 (KG)</th>
+                  <th style="text-align:center; background-color: #eaeaea;">Pa. 730 (KG)</th>
+                  
+
+                  <!--<th style="text-align:center; background-color: #9b9b9b;">i (%)</th>-->
+                </tr>
+            </thead>
+          <tbody>
+                        <tr>
+                
+                <td>
+                    1
+                </td>
+                
+                <td>
+                   39194
+                </td>
+                <td>
+                   H
+                </td>
+                 <td>
+                   NLA
+                </td>
+                <td>
+                   35012
+                </td>
+                <td>
+                  393
+                </td>
+                <td>
+                  140
+                </td>
+                 <td>
+                  87.38
+                </td>
+                <td>
+                  132.16
+                </td>
+                <td>
+                  181.15
+                </td>
+                <td>
+                  234.33
+                </td>
+            </tr>
+                        <tr>
+                
+                <td>
+                    2
+                </td>
+                
+                <td>
+                   39774
+                </td>
+                <td>
+                   H
+                </td>
+                 <td>
+                   NLA
+                </td>
+                <td>
+                   37143
+                </td>
+                <td>
+                  258
+                </td>
+                <td>
+                  140
+                </td>
+                 <td>
+                  117.4
+                </td>
+                <td>
+                  185.62
+                </td>
+                <td>
+                  260.23
+                </td>
+                <td>
+                  341.24
+                </td>
+            </tr>
+                        <tr>
+                
+                <td>
+                    3
+                </td>
+                
+                <td>
+                   39771
+                </td>
+                <td>
+                   H
+                </td>
+                 <td>
+                   NLA
+                </td>
+                <td>
+                   35019
+                </td>
+                <td>
+                  258
+                </td>
+                <td>
+                  150
+                </td>
+                 <td>
+                  125.35
+                </td>
+                <td>
+                  199.77
+                </td>
+                <td>
+                  281.16
+                </td>
+                <td>
+                  369.53
+                </td>
+            </tr>
+                        <tr>
+                
+                <td>
+                    4
+                </td>
+                
+                <td>
+                   39782
+                </td>
+                <td>
+                   H
+                </td>
+                 <td>
+                   NLA
+                </td>
+                <td>
+                   38240
+                </td>
+                <td>
+                  234
+                </td>
+                <td>
+                  155
+                </td>
+                 <td>
+                  139.51
+                </td>
+                <td>
+                  224.98
+                </td>
+                <td>
+                  318.46
+                </td>
+                <td>
+                  419.96
+                </td>
+            </tr>
+                        <tr>
+                
+                <td>
+                    5
+                </td>
+                
+                <td>
+                   39511
+                </td>
+                <td>
+                   H
+                </td>
+                 <td>
+                   NLA
+                </td>
+                <td>
+                   38198
+                </td>
+                <td>
+                  274
+                </td>
+                <td>
+                  160
+                </td>
+                 <td>
+                  127.26
+                </td>
+                <td>
+                  203.18
+                </td>
+                <td>
+                  286.2
+                </td>
+                <td>
+                  376.35
+                </td>
+            </tr>
+                        <tr>
+                
+                <td>
+                    6
+                </td>
+                
+                <td>
+                   39699
+                </td>
+                <td>
+                   H
+                </td>
+                 <td>
+                   NLA
+                </td>
+                <td>
+                   35007
+                </td>
+                <td>
+                  206
+                </td>
+                <td>
+                  160
+                </td>
+                 <td>
+                  159.37
+                </td>
+                <td>
+                  260.34
+                </td>
+                <td>
+                  370.78
+                </td>
+                <td>
+                  490.68
+                </td>
+            </tr>
+                        <tr>
+                
+                <td>
+                    7
+                </td>
+                
+                <td>
+                   42020
+                </td>
+                <td>
+                   H
+                </td>
+                 <td>
+                   MTA
+                </td>
+                <td>
+                   38701
+                </td>
+                <td>
+                  235
+                </td>
+                <td>
+                  195
+                </td>
+                 <td>
+                  175.21
+                </td>
+                <td>
+                  
+                </td>
+                <td>
+                  
+                </td>
+                <td>
+                  
+                </td>
+            </tr>
+                        <tr>
+                
+                <td>
+                    8
+                </td>
+                
+                <td>
+                   41781
+                </td>
+                <td>
+                   H
+                </td>
+                 <td>
+                   MTA
+                </td>
+                <td>
+                   39543
+                </td>
+                <td>
+                  406
+                </td>
+                <td>
+                  210
+                </td>
+                 <td>
+                  120.89
+                </td>
+                <td>
+                  
+                </td>
+                <td>
+                  
+                </td>
+                <td>
+                  
+                </td>
+            </tr>
+                        <tr>
+                
+                <td>
+                    9
+                </td>
+                
+                <td>
+                   42021
+                </td>
+                <td>
+                   H
+                </td>
+                 <td>
+                   MTA
+                </td>
+                <td>
+                   38603
+                </td>
+                <td>
+                  234
+                </td>
+                <td>
+                  215
+                </td>
+                 <td>
+                  193.19
+                </td>
+                <td>
+                  
+                </td>
+                <td>
+                  
+                </td>
+                <td>
+                  
+                </td>
+            </tr>
+                        <tr>
+                
+                <td>
+                    10
+                </td>
+                
+                <td>
+                   41173
+                </td>
+                <td>
+                   H
+                </td>
+                 <td>
+                   MTA
+                </td>
+                <td>
+                   38537
+                </td>
+                <td>
+                  572
+                </td>
+                <td>
+                  221
+                </td>
+                 <td>
+                  100.38
+                </td>
+                <td>
+                  
+                </td>
+                <td>
+                  
+                </td>
+                <td>
+                  
+                </td>
+            </tr>
+                        <tr>
+                
+                <td>
+                    11
+                </td>
+                
+                <td>
+                   42012
+                </td>
+                <td>
+                   H
+                </td>
+                 <td>
+                   MTA
+                </td>
+                <td>
+                   39157
+                </td>
+                <td>
+                  243
+                </td>
+                <td>
+                  2024
+                </td>
+                 <td>
+                  183.26
+                </td>
+                <td>
+                  
+                </td>
+                <td>
+                  
+                </td>
+                <td>
+                  
+                </td>
+            </tr>
+                        <tr>
+                
+                <td>
+                    12
+                </td>
+                
+                <td>
+                   42013
+                </td>
+                <td>
+                   H
+                </td>
+                 <td>
+                   MTA
+                </td>
+                <td>
+                   38799
+                </td>
+                <td>
+                  236
+                </td>
+                <td>
+                  2024
+                </td>
+                 <td>
+                  170.3
+                </td>
+                <td>
+                  
+                </td>
+                <td>
+                  
+                </td>
+                <td>
+                  
+                </td>
+            </tr>
+                        <tr>
+                
+                <td>
+                    13
+                </td>
+                
+                <td>
+                   42014
+                </td>
+                <td>
+                   H
+                </td>
+                 <td>
+                   MTA
+                </td>
+                <td>
+                   38561
+                </td>
+                <td>
+                  236
+                </td>
+                <td>
+                  2024
+                </td>
+                 <td>
+                  178.98
+                </td>
+                <td>
+                  
+                </td>
+                <td>
+                  
+                </td>
+                <td>
+                  
+                </td>
+            </tr>
+                      </tbody>
+          <thead>                  
+             <tr class="title-header-table">
+              <th colspan="6" style="background-color: #9b9b9b;"> PROMEDIOS</th>
+              <th style="background-color: #9b9b9b;">601.38</th>
+              <th style="background-color: #9b9b9b;">144.5</th>
+              <th style="background-color: #9b9b9b;">201.01</th>
+              <th style="background-color: #9b9b9b;">283</th>
+              <th style="background-color: #9b9b9b;">372.02</th>
+            </tr>
+          </thead>
+            </table>
+        </div>
+    </div> 
+
+    
+  
+    </body>
+</html>
